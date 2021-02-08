@@ -13,3 +13,7 @@ Obst | Esel | Lorem ipsum
 **Tiere**
 
 Biene | Baum
+
+
+
+>[zur Hauptseite](https://github.com/M-Marvin/MCMOD-RedTec/wiki)
