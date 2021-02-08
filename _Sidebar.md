@@ -1,4 +1,4 @@
 Test-Seitenleiste
 * 1
 * 546
-![fdg](https://de.wikipedia.org/wiki/Wikipedia:Hauptseite#/media/Datei:Semerkhet_label.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/1/18/Semerkhet_label.jpg)
