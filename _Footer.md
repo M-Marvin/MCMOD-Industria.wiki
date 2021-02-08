@@ -1,21 +1,15 @@
-### Blöcke
+**Blöcke**
 
-**Deko**
+Stein | Salzblock | Pfirsischblock | Importobst | Tagliatelle | Gabel
 
-Stein | Salzblock | Pfirsischblock | Importobst
+***
 
-**Nutzen**
+**Items**
 
-Tagliatelle | Gabel
-
-### Items
 Obst | Esel | Lorem ipsum
 
-### Tiere
-**Aggressiv**
+***
 
-Biene
+**Tiere**
 
-**Passiv**
-
-Baum
+Biene | Baum
