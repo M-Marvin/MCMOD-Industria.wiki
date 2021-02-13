@@ -1,14 +1,18 @@
 **Oxide** sind ein Zwischenprodukt bei der industriellen Gewinnung von Eisen, Kupfer und Zinn aus Erzen, die auch beim Schreddern verwitterter Metallteile entstehen.
 
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/iron_oxide.png)
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/copper_oxide.png)
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/tin_oxide.png)
+
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Oxide#eigenschaften)
 
-> Gewinnung
+> [Gewinnung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Oxide#gewinnung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Oxide#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Oxide#geschichte)
 
 ### Eigenschaften
 **Datenwerte**
@@ -26,4 +30,4 @@ Außerdem ist es möglich, Oxide durch das Schreddern verwitterter Metallteile i
 Oxide werden bei der industriellen Metallproduktion verwendet, um möglichst effizient Metalle aus Erzen zu gewinnen oder um Schottteile wiederzuverwerten. Sie werden in der Mischanlage mit Schwefelsäure gemischt, wobei die Lösungen der jeweiligen Metalle entstehen, welche dann weiter verarbeitet werden können.
 
 ### Geschichte
-* **0.3-pre** - Oxide hinzugefügt
+* **0.3-pre** - Eisen-, Kupfer- und Zinnoxid hinzugefügt
