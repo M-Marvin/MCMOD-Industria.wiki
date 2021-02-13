@@ -17,7 +17,7 @@
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/pure_nickel.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/pure_palladium.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/pure_silver.png)
-[Reine Metalle](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Reine-Metalle) |
+[Reine Metalle](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Reine-Metalle) _(unveröffentlicht)_ |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola_seeds.png)
 [Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) |
