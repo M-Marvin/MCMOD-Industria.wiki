@@ -19,7 +19,12 @@
 Salzkraut ist ein unsolider Block, der nur auf verschiedenen Sandarten und auf grober Erde platziert werden kann. Spieler und Mobs können ihn durchqueren.
 
 **Blockeigenschaften**
-* `stage` mit Werten `0-3` für das Wachstumsstadium der Pflanze
+* `stage` mit Werten `0` bis `3` für das Wachstumsstadium der Pflanze
+
+**Datenwerte**
+* `salsola` für das Salzkraut
+* `salsola_seeds` für die Salzkraut-Samen
+* `salsola_seeds` für die platzierte Pflanze
 
 ### Vorkommen
 
