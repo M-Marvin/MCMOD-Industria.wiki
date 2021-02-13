@@ -4,11 +4,17 @@
 
 > **INHALTSVERZEICHNIS**
 
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefel#eigenschaften)
+
 > [Gewinnung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefel#gewinnung)
 
 > [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefel#verwendung)
 
 > [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefel#geschichte)
+
+### Eigenschaften
+**Datenwerte**
+* `sulfur`
 
 ### Gewinnung
 Schwefel wird beim Abbauen von Schwefelerz fallen gelassen. Bei Verwendung einer unverzauberten Spitzhacke werden pro Erz 2-3 Schwefel fallen gelassen. Mit der Verzauberung _Glück_ kann die Ausbeute weiter erhöht werden.
