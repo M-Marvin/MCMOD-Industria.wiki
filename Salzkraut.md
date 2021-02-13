@@ -2,15 +2,15 @@
 
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut#eigenschaften)
 
-> Vorkommen
+> [Vorkommen](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut#vorkommen)
 
-> Gewinnung
+> [Gewinnung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut#gewinnung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut#geschichte)
 
 ### Eigenschaften
 Salzkraut ist ein unsolider Block, der nur auf verschiedenen Sandarten und auf grober Erde platziert werden kann. Spieler und Mobs können ihn durchqueren.
