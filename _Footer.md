@@ -4,7 +4,11 @@
 
 > **Blöcke**
 
+[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) |
+
 > **Items**
+
+[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) |
 
 > **Kreaturen**
 
