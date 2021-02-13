@@ -1,5 +1,8 @@
 **Salzkraut** ist eine in trockenen Gebieten anzutreffende Pflanze, die auch als Nahrungsmittel dient.
 
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/salsola.png)
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/salsola_seeds.png)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut#eigenschaften)
@@ -11,9 +14,6 @@
 > [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut#verwendung)
 
 > [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut#geschichte)
-
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/salsola.png)
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/salsola_seeds.png)
 
 ### Eigenschaften
 Salzkraut ist ein unsolider Block, der nur auf verschiedenen Sandarten und auf grober Erde platziert werden kann. Spieler und Mobs können ihn durchqueren.
