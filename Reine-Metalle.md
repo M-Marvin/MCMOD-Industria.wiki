@@ -1,0 +1,30 @@
+**Reine Metalle** sind Zwischenprodukte, die bei der industriellen Metallgewinnung von [nicht-oxidierenden](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Oxide) Metallen entstehen. Außerdem fallen sie beim Recyclen von Metallprodukten an.
+
+> INHALTSVERZEICHNIS
+
+> Eigenschaften
+
+> Gewinnung
+
+> Verwendung
+
+> Geschichte
+
+### Eigenschaften
+**Datenwerte**
+
+* `pure_gold` für reines Gold
+* `pure_nickel` für reines Nickel
+* `pure_palladium` für reines Palladium
+* `pure_silver` für reines Silber
+
+### Gewinnung
+Beim Verarbeiten von gemahlenen Erzen oder von gewaschenen gemahlenen Erzen in der Thermalzentrifuge entstehen reine Metalle. Dabei ergibt eine Einheit gemahlenes Erz eine Einheit reines Metall.
+
+Des Weiteren entstehen reine Metalle, wenn Metallprodukte zum Recycling in der Schredder zerkleinert werden.
+
+### Verwendung
+Reines Metall ist der letzte Zwischenschritt der industriellen Metallgewinnung der meisten Metalle. In verschiedenen Öfen kann es zu Barren geschmolzen werden. Pro reiner Metalleinheit werden zwei Barren des jeweiligen Metalls produziert, was ertragreicher ist als die Erze direkt einzuschmelzen.
+
+### Geschichte
+* **0.4-pre** _(unveröffentlicht)_ - reines Gold, Nickel, Palladium und Silber hinzugefügt
