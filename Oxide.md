@@ -18,7 +18,7 @@
 **Datenwerte**
 
 * `iron_oxid` für das Eisenoxid
-* `copper_oxie` für das Kupferoxid
+* `copper_oxid` für das Kupferoxid
 * `tin_oxid` für das Zinnoxid
 
 ### Gewinnung
