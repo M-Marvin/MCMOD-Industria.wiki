@@ -6,7 +6,7 @@
 
 _Natur:_
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/salsola_stage3.png)
-[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) |
+[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut)
 
 _Baumaterial:_
 
@@ -17,7 +17,7 @@ _Maschinen_
 _Natur:_
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola_seeds.png)
-[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) |
+[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut)
 
 _Herstellung:_
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/copper_oxid.png)
