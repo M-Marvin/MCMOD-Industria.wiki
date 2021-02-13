@@ -5,6 +5,6 @@ _Currently, there is no english version of this wiki and there are no plans to c
 ### UNVOLLSTÄNDIG / WIKI IM AUFBAU!
 
 Willkommen im **[ModName]**-Wiki!
-Hier sind alle Infos über die Inhalte von [ModName] zusammengefasst. In der Übersicht am Ende der seite finden sich Links zu allen Blöcken, Items, Kreaturen und übrigen Inhalten.
+Hier sind alle Infos über die Inhalte von [ModName] zusammengefasst. In der Übersicht am Ende der Seite finden sich Links zu allen Blöcken, Items, Kreaturen und übrigen Inhalten.
 
 _Viel Spaß beim Lesen_
