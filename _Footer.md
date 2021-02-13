@@ -8,4 +8,4 @@
 
 > **Gameplay**
 
->[zur Hauptseite](https://github.com/M-Marvin/MCMOD-RedTec/wiki)
+>[zur Hauptseite](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Mod-Wiki)
