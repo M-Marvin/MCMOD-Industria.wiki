@@ -1,0 +1,31 @@
+**Salzkraut** ist eine in trockenen Gebieten anzutreffende Pflanze, die auch als Nahrungsmittel dient.
+
+> **INHALTSVERZEICHNIS**
+
+> Eigenschaften
+
+> Vorkommen
+
+> Gewinnung
+
+> Verwendung
+
+> Geschichte
+
+### Eigenschaften
+Salzkraut ist ein unsolider Block, der nur auf verschiedenen Sandarten und auf grober Erde platziert werden kann. Spieler und Mobs können ihn durchqueren.
+
+### Vorkommen
+
+Salzkraut kann in Wüsten, Tafelbergen und deren Varianten verteilt in der Landschaft gefunden werden. Natürlich generiertes Salzkraut ist immer voll ausgewachsen, der Spieler kann jedoch manuell mit Salzkrautsamen auch neues Salzkraut anpflanzen.
+
+### Gewinnung
+Beim Abbau mit der Hand werden 0-2 Salzkrautsamen und 1-2 Salzkraut fallen gelassen. Diese Menge wird nicht durch ein mit _Glück_ verzaubertes Werkzeug beeinflusst.
+
+### Verwendung
+Salzkraut kann gegessen werden, um zwei Hungerpunkte zu regenerieren.
+
+Salzkrautsamen können genutzt werden, um neues Salzkraut anzupflanzen. Außerdem können Hühner damit gefüttert werden, um diese zu paaren.
+
+### Geschichte
+* 0.1-pre - Salzkraut hinzugefügt
