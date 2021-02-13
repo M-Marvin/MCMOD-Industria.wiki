@@ -4,11 +4,11 @@
 
 > **Blöcke**
 
-[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) |
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/salsola_stage3.png) [Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) |
 
 > **Items**
 
-[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) |
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola.png)![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola_seeds.png)[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) |
 
 > **Kreaturen**
 
