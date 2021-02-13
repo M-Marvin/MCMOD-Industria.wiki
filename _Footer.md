@@ -8,8 +8,7 @@
 
 > **Items**
 
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola.png)![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola_seeds.png)[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) | ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/sulfur.png) [Schwefel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefel)
-
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/copper_oxid.png) ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/iron_oxid.png) ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/tin_oxid.png) [Oxide](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Oxide) | ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola.png) ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola_seeds.png)[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) | ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/sulfur.png) [Schwefel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefel)
 > **Kreaturen**
 
 > **Gameplay**
