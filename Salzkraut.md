@@ -34,4 +34,4 @@ Salzkraut kann gegessen werden, um zwei Hungerpunkte zu regenerieren.
 Salzkrautsamen können genutzt werden, um neues Salzkraut anzupflanzen. Außerdem können Hühner damit gefüttert werden, um diese zu paaren.
 
 ### Geschichte
-* 0.1-pre - Salzkraut hinzugefügt
+* **0.1-pre** - Salzkraut hinzugefügt
