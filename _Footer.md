@@ -8,7 +8,7 @@
 
 > **Items**
 
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola.png)![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola_seeds.png)[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) |
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola.png)![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola_seeds.png)[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) | ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/sulfur.png) [Schwefel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefel)
 
 > **Kreaturen**
 
