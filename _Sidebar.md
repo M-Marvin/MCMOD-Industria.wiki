@@ -1,3 +1,3 @@
 > Übersicht
 
-> [Zur Hauptseite](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Mod-Wiki)
+> [Zur Hauptseite](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Home)
