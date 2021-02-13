@@ -4,11 +4,22 @@
 
 > **Blöcke**
 
+_Natur:_
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/salsola_stage3.png)
 [Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) |
 
+_Baumaterial:_
+
+_Maschinen_
+
 > **Items**
 
+_Natur:_
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola.png)
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola_seeds.png)
+[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) |
+
+_Herstellung:_
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/copper_oxid.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/iron_oxid.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/tin_oxid.png)
@@ -18,11 +29,11 @@
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/pure_palladium.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/pure_silver.png)
 [Reine Metalle](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Reine-Metalle) _(unveröffentlicht)_ |
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola.png)
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola_seeds.png)
-[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/sulfur.png)
 [Schwefel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefel)
+
+_Werkzeuge & Waffen:_
+
 > **Kreaturen**
 
 > **Gameplay**
