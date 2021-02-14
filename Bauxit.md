@@ -29,7 +29,7 @@ Es werden durchschnittlich 3 Adern pro Chunk generiert.
 Um Bauxit abzubauen, wird mindestens eine Holzspitzhacke benötigt. Der Bauxitblock lässt dabei sich selbst fallen, bauxithaltiger Stein ebenso. Die Verzauberung _Glück_ wirkt sich nicht auf die Ausbeute aus.
 
 ### Verwendung
-Der Hauptzweck von Bauxit ist die Gewinnung von Aluminium. Dazu wird es in der Schredder zu gemahlenem Bauxit gemahlen, welches dann mit [Natronlauge](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Natronlauge) zu Aluminiumlösung vermischt und weiter verarbeitet wird.
+Der Hauptzweck von Bauxit ist die Gewinnung von Aluminium. Dazu wird es in der Schredder zu gemahlenem Bauxit gemahlen, welches dann mit [Schwefelsäure](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefelsäure) zu Aluminiumlösung vermischt und weiter verarbeitet wird.
 
 Außerdem kann Bauxit als Baumaterial dienen.
 
