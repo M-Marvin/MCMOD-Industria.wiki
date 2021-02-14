@@ -34,7 +34,7 @@ Salzkraut kann in Wüsten, Tafelbergen und deren Varianten verteilt in der Lands
 Beim Abbau einer ausgewachsenen Salzkrautpflanze mit der Hand werden 0-2 Salzkrautsamen und 1-2 Salzkraut fallen gelassen. Diese Menge wird nicht durch ein mit _Glück_ verzaubertes Werkzeug beeinflusst. Nicht ausgewachsene Salzkrautpflanzen lassen lediglich eine Salzkrautsamen fallen.
 
 ### Verwendung
-Salzkraut kann gegessen werden, um zwei Hungerpunkte zu regenerieren.
+Salzkraut kann gegessen werden, um zwei (![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/Symbols/InventoryIcons/hunger_full.png)) Hungerpunkte zu regenerieren.
 
 Salzkrautsamen können genutzt werden, um neues Salzkraut anzupflanzen. Außerdem können Hühner damit gefüttert werden, um diese zu paaren.
 
