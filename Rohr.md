@@ -20,7 +20,8 @@ Mit `Shift` + `RMB` können Rohre entleert werden, beispielsweise falls eine fal
 Dies betrifft aber nur den angeklickten Block.
 
 **Blockeigenschaften**
-* `down`, `east`, `north`, `south`, `up` und `west` mit Werten `true` oder `false` für Anschluss an die jeweilige Richtung und `middle` mit den Werten `close`, `open` oder `none` für den zustand des "Mittelstücks" des Rohres.
+* `down`, `east`, `north`, `south`, `up` und `west` mit Werten `true` oder `false` für Anschluss an die jeweilige Richtung 
+* `middle` mit den Werten `close`, `open` oder `none` für den zustand des "Mittelstücks" des Rohres
 
 **Datenwerte**
 * `fluid_pipe`
