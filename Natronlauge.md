@@ -30,7 +30,7 @@ Aktuell kann Natronlauge nicht hergestellt werden.
 ### Verwendung
 Natronlauge wird für zwei Hauptzwecke verwendet:
 
-Zum Einen  ist sie notwendig, um aus [Wolframit](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Wolframit) Wolfram zu gewinnen. Dazu wird das Gestein gemahlen und inder Mischanlage mit Natronlauge gelöst, 1000mb Natronlauge und eine Einheit des gemahlenen Steins bringen dabei 1000mb der Lösung.
+Zum Einen  ist sie notwendig, um aus [Wolframit](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Wolframit) Wolfram zu gewinnen. Dazu wird das Gestein gemahlen und in der Mischanlage mit Natronlauge gelöst, 1000mb Natronlauge und eine Einheit des gemahlenen Steins bringen dabei 1000mb der Lösung.
 
 Zweitens wird die Lauge benötigt, um [Schwefelsäure](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefels%C3%A4ure) zu erzeugen. In der Mischanlage werden 1000mb Natronlauge und 2 Stück [Schwefel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefel) zu 1000mb Schwefelsäure verarbeitet.
 
