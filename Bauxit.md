@@ -1,16 +1,16 @@
-**Bauxit** ist ein rötliches Gestein, aus dem in einem komplexen Verfahren Aluminium gewonnen werden kann. **Bauxithaltiges Stein** ist ein Stein, in dem Spuren von Bauxit gefunden werden können.
+**Bauxit** ist ein rötliches Gestein, aus dem in einem komplexen Verfahren Aluminium gewonnen werden kann. **Bauxithaltiger Stein** ist ein Stein, in dem Spuren von Bauxit gefunden werden können.
 
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Bauxit#eigenschaften)
 
-> Vorkommen
+> [Vorkommen](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Bauxit#vorkommen)
 
-> Gewinnung
+> [Gewinnung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Bauxit#gewinnung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Bauxit#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Bauxit#geschichte)
 
 ### Eigenschaften
 Bauxit verhält sich wie Stein. Es besitzt ein Muster, welches Diorit ähnelt, ist jedoch anders gefärbt.
