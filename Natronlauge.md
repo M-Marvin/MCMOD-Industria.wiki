@@ -1,4 +1,4 @@
-**Natronlauge** _(NaOH (aq))_ ist eine Flüssigkeit, die zur Herstellung von [Schwefelsäure](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefels%C3%A4ure) und in der Gewinnung von Bauxit und Wolfram verwendet wird.
+**Natronlauge** _(NaOH (aq))_ ist eine Flüssigkeit, die zur Herstellung von [Schwefelsäure](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefels%C3%A4ure) und in der Gewinnung Wolfram verwendet wird.
 
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/natron_lye_bucket.png)
 
@@ -13,7 +13,7 @@
 > [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Natronlauge#geschichte)
 
 ### Eigenschaften
-Natronlauge ist eine weiße bis graue trübe Flüssigkeit, aus der Dampfpartikel aufsteigen. Bei Kontakt mit der Lauge nehmen Spieler und Kreaturen pro Sekunde 1 (![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/Symbols/InventoryIcons/heart_half.png)) Schaden. Außerdem erhalten sie den Effekt ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/Symbols/EffectIcons/poison.png) Vergiftung I für 5 Sekunden.
+Natronlauge ist eine weiße bis graue trübe Flüssigkeit, aus der Dampfpartikel aufsteigen. Bei Kontakt mit der Lauge nehmen Spieler und Kreaturen pro Sekunde 1/2 (![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/Symbols/InventoryIcons/heart_half.png)) Schaden. Außerdem erhalten sie den Effekt ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/Symbols/EffectIcons/poison.png) Vergiftung I für 5 Sekunden.
 
 Stirbt der Spieler durch Kontakt mit Natronlauge, lauten die möglichen Todesmeldungen:
 * `Spieler` wurde aufgelöst.
@@ -30,8 +30,8 @@ Aktuell kann Natronlauge nicht hergestellt werden.
 ### Verwendung
 Natronlauge wird für zwei Hauptzwecke verwendet:
 
-Zum Einen  ist sie notwendig, um aus [Bauxit](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Bauxit) und [Wolframit](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Wolframit) die Metalle Aluminium und Wolfram zu gewinnen. Dazu werden die Gesteine gemahlen und in
-der Mischanlage Natronlauge gelöst, 1000mb Natronlauge und eine Einheit der gemahlenen Steine bringen dabei 1000mb der jeweiligen Lösung.
+Zum Einen  ist sie notwendig, um aus [Wolframit](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Wolframit) Wolfram zu gewinnen. Dazu wird das Gestein gemahlen und in
+der Mischanlage mit Natronlauge gelöst, 1000mb Natronlauge und eine Einheit des gemahlenen Steins bringen dabei 1000mb der Lösung.
 
 Zweitens wird die Lauge benötigt, um [Schwefelsäure](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefels%C3%A4ure) zu erzeugen. In der Mischanlage werden 1000mb Natronlauge und 2 Stück [Schwefel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefel) zu 1000mb Schwefelsäure verarbeitet.
 
