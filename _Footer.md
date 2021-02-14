@@ -2,6 +2,8 @@
 
 > **Allgemeine Infos**
 
+[Test-Seite](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Tabellentest)
+
 > **Blöcke**
 
 _Natur:_
