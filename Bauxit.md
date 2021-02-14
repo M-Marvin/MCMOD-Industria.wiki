@@ -1,0 +1,35 @@
+**Bauxit** ist ein rötliches Gestein, aus dem in einem komplexen Verfahren Aluminium gewonnen werden kann. **Bauxithaltiges Stein** ist ein Stein, in dem Spuren von Bauxit gefunden werden können.
+
+> **INHALTSVERZEICHNIS**
+
+> Eigenschaften
+
+> Vorkommen
+
+> Gewinnung
+
+> Verwendung
+
+> Geschichte
+
+### Eigenschaften
+Bauxit verhält sich wie Stein. Es besitzt ein Muster, welches Diorit ähnelt, ist jedoch anders gefärbt.
+
+**Datenwerte**
+
+* `bauxit` für Bauxit
+* `bauxit_ore` für bauxithaltigen Stein
+
+### Vorkommen
+Bauxit ist in der Oberwelt in allen Biomen unter der Höhe `y=150` in großen Ablagerungen zu finden, die im Inneren aus Bauxit bestehen und von bauxithaltigem Stein ummantelt sind.
+
+### Gewinnung
+Um Bauxit abzubauen, wird mindestens eine Holzspitzhacke benötigt. Der Bauxitblock lässt dabei sich selbst fallen, bauxithaltiger Stein ebenso. Die Verzauberung _Glück_ wirkt sich nicht auf die Ausbeute aus.
+
+### Verwendung
+Der Hauptzweck von Bauxit ist die Gewinnung von Aluminium. Dazu wird es in der Schredder zu gemahlenem Bauxit gemahlen, welches dann mit [Natronlauge](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Natronlauge) zu Aluminiumlösung vermischt und weiter verarbeitet wird.
+
+Außerdem kann Bauxit als Baumaterial dienen.
+
+### Geschichte
+* **0.1-pre** - Bauxit und bauxithaltiger Stein hinzugefügt
