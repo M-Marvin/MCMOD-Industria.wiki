@@ -21,7 +21,7 @@ Dies betrifft aber nur den angeklickten Block.
 
 **Blockeigenschaften**
 * `down`, `east`, `north`, `south`, `up` und `west` mit Werten `true` oder `false` für Anschluss an die jeweilige Richtung 
-* `middle` mit den Werten `close`, `open` oder `none` für den zustand des "Mittelstücks" des Rohres
+* `middle` mit den Werten `close`, `open` oder `none` für den Zustand des "Mittelstücks" des Rohres
 
 **Datenwerte**
 * `fluid_pipe`
