@@ -9,7 +9,10 @@ _Natur:_
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/bauxit_ore.png)
 [Bauxit](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Bauxit) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/salsola_stage3.png)
-[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut)
+[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) |
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/wolframit.png)
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/wolframit_ore.png)
+[Wolframit](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Wolframit) _(unveröffentlicht)_ |
 
 _Baumaterial:_
 
