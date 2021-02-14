@@ -21,7 +21,7 @@ Bauxit verhält sich wie Stein. Es besitzt ein Muster, welches Diorit ähnelt, i
 * `bauxit_ore` für bauxithaltigen Stein
 
 ### Vorkommen
-Bauxit ist in der Oberwelt in allen Biomen unter der Höhe `y=45-256` in großen Ablagerungen zu finden, die im Inneren aus Bauxit bestehen und von bauxithaltigem Stein ummantelt sind.
+Bauxit ist in der Oberwelt in allen Biomen über der Höhe `y=45` in großen Ablagerungen zu finden, die im Inneren aus Bauxit bestehen und von bauxithaltigem Stein ummantelt sind.
 
 Es werden durchschnittlich 3 Adern pro Chunk generiert.
 
