@@ -1,14 +1,14 @@
 **Metallblechlatten** sind ein dekoratives Baumaterial, das in verschiedenen Metallarten verfügbar ist und aus Metallplatten besteht.
 
-> _INHALTSVERZEICHNIS_
+> **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechlatten#eigenschaften)
 
-> Herstellung
+> [Herstellung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechlatten#herstellung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechlatten#verwendung)
 
-> Geschichte
+>[Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechlatten#geschichte)
 
 ### Eigenschaften
 Metalllatten sind, ähnlich wie Metallbleche, ein dekoratives Baumaterial. Kupfer-, Eisen- und Zinnblechlatten oxidieren mit der Zeit über 3 Stufen und verändern ihre Farbe. Dies kann durch Überziehen mit Wachs verhindert werden.
