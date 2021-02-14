@@ -1,5 +1,7 @@
 **Schwefelsäure** _(H₂SO₄ (aq))_ ist eine Flüssigkeit, die hauptsächlich dazu genutzt wird, [Oxide](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Oxide) zu lösen, um diese in der Raffinerie zu Metallen zu verarbeiten.
 
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/sulfuric_acid_bucket.png)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefels%C3%A4ure#eigenschaften)
