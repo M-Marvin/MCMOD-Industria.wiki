@@ -2,13 +2,13 @@
 
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Rohr#eigenschaften)
 
-> Herstellung
+> [Herstellung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Rohr#herstellung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Rohr#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Rohr#geschichte)
 
 ### Eigenschaften
 Rohre verbinden sich mit verschiedenen Maschinen und anderen Rohren und formen so eine Verbindung. Dies ermöglicht es, Flüssigkeiten in einer industriellen Produktion einfach zu verschiedenen Maschinen zu transportieren. Um Flüssigkeiten zu transportieren, wird keine elektrische Energie benötigt.
