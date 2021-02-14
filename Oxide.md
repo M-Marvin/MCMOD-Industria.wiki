@@ -27,7 +27,7 @@ Oxide entstehen beim Verarbeiten von gemahlenen, möglicherweise auch gewaschene
 Außerdem ist es möglich, Oxide durch das Schreddern verwitterter Metallteile in der Schredder zu erhalten, wodurch es möglich ist, diese zu recyceln.
 
 ### Verwendung
-Oxide werden bei der industriellen Metallproduktion verwendet, um möglichst effizient Metalle aus Erzen zu gewinnen oder um Schottteile wiederzuverwerten. Sie werden in der Mischanlage mit Schwefelsäure gemischt, wobei die Lösungen der jeweiligen Metalle entstehen, welche dann weiter verarbeitet werden können.
+Oxide werden bei der industriellen Metallproduktion verwendet, um möglichst effizient Metalle aus Erzen zu gewinnen oder um Schottteile wiederzuverwerten. Sie werden in der Mischanlage mit [Schwefelsäure](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefels%C3%A4ure) gemischt, wobei die Lösungen der jeweiligen Metalle entstehen, welche dann weiter verarbeitet werden können.
 
 ### Geschichte
 * **0.3-pre** - Eisen-, Kupfer- und Zinnoxid hinzugefügt
