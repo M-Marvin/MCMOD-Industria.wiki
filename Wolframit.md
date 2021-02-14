@@ -1,4 +1,4 @@
-**Wolframit** ist ein dunkles kristallines Gestein, aus dem in mehreren Schritten Wolfram erhalten werden kann. **Wolramithaltiger Stein** enthält weniger Wolfram.
+**Wolframit** ist ein dunkles kristallines Gestein, aus dem in mehreren Schritten Wolfram erhalten werden kann. **Wolframithaltiger Stein** enthält weniger Wolfram.
 
 > **INHALTSVERZEICHNIS**
 
