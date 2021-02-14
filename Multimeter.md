@@ -2,13 +2,13 @@ Das **Multimeter** ist ein Werkzeug, das dazu dient, Daten über elektrische Ene
 
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Multimeter#eigenschaften)
 
-> Herstellung
+> [Herstellung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Multimeter#herstellung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Multimeter#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Multimeter#geschichte)
 
 ### Eigenschaften
 
