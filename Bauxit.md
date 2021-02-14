@@ -21,7 +21,9 @@ Bauxit verhält sich wie Stein. Es besitzt ein Muster, welches Diorit ähnelt, i
 * `bauxit_ore` für bauxithaltigen Stein
 
 ### Vorkommen
-Bauxit ist in der Oberwelt in allen Biomen unter der Höhe `y=150` in großen Ablagerungen zu finden, die im Inneren aus Bauxit bestehen und von bauxithaltigem Stein ummantelt sind.
+Bauxit ist in der Oberwelt in allen Biomen unter der Höhe `y=45-256` in großen Ablagerungen zu finden, die im Inneren aus Bauxit bestehen und von bauxithaltigem Stein ummantelt sind.
+
+Es werden durchschnittlich 3 Adern pro Chunk generiert.
 
 ### Gewinnung
 Um Bauxit abzubauen, wird mindestens eine Holzspitzhacke benötigt. Der Bauxitblock lässt dabei sich selbst fallen, bauxithaltiger Stein ebenso. Die Verzauberung _Glück_ wirkt sich nicht auf die Ausbeute aus.
