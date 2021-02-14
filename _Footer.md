@@ -17,6 +17,8 @@ _Natur:_
 [Wolframit](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Wolframit) _(unveröffentlicht)_ |
 
 _Baumaterial:_
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/silver_planks.png)
+[Metallblechlatten](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechlatten)
 
 _Maschinen_:
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/itemblock/fluid_pipe.png)
