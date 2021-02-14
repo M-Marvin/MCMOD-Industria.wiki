@@ -38,6 +38,8 @@ _Werkzeuge & Waffen:_
 
 > **Flüssigkeiten**
 
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/natron_lye_bucket.png)
+[Natronlauge](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Natronlauge) _(unveröffentlicht)_ |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/sulfuric_acid_bucket.png)
 [Schwefelsäure](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefels%C3%A4ure)
 
