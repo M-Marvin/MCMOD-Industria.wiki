@@ -1,0 +1,28 @@
+Das **Multimeter** ist ein Werkzeug, das dazu dient, Daten über elektrische Energie abzulesen.
+
+> **INHALTSVERZEICHNIS**
+
+> Eigenschaften
+
+> Herstellung
+
+> Verwendung
+
+> Geschichte
+
+### Eigenschaften
+
+**Datenwerte**
+* `energy_meter`
+
+### Herstellung
+[folgt]
+
+### Verwendung
+Mit dem Multimeter kann der Spieler Daten von Kabeln und elektrischen Maschinen auslesen. Um die Daten zu erhalten, muss er das Multimeter in der Hand halten und einen Rechtsklick auf den gewünschten Block ausführen. Es werden dabei Spannung, Leistung und Stärke des elektrischen Stroms ausgegeben, sowie die verfügbaren Mengen im Stromnetz.
+
+Die ausgegebene Nachricht lautet:
+* "Energie an `Gerät`: `Spannung`V, `Stromstärke`A, `Leistung`W, Verfügbar: `Leistung`W (`Stromstärke`A)"
+
+### Geschichte:
+* **0.x-pre** - Multimeter hinzugefügt
