@@ -55,4 +55,13 @@ _Werkzeuge & Waffen:_
 
 > **Gameplay**
 
+> **Versionen**
+
+_Beta:_
+[0.1-pre](https://github.com/M-Marvin/MCMOD-RedTec/wiki/0.1-pre) |
+[0.2-pre](https://github.com/M-Marvin/MCMOD-RedTec/wiki/0.2-pre) |
+[0.3-pre](https://github.com/M-Marvin/MCMOD-RedTec/wiki/0.3-pre)
+
+_Vollversion:_
+
 >[zur Hauptseite](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Home)
