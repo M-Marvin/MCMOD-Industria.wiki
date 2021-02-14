@@ -28,6 +28,7 @@ In der Mischanlage ergeben 1000mb [Natronlauge](https://github.com/M-Marvin/MCMO
 
 ### Verwendung
 Schwefelsäure kann in der Mischanlage mit [Oxiden](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Oxide) gemischt werden, um Metalllösungen zu gewinnen. Diese können dann in der Raffinerie zu Metallen verarbeitet werden, um die Ausbeute zu erhöhen. 1000mb Schwefelsäure werden mit einem Stück Oxid gemischt, um 1000mb Lösung zu erhalten.
+Bei nicht-oxidischen erzen die gelöst werden müssen (Bauxit und Wolframit) werden 3 Einheiten benötigt.
 
 Außerdem kann Schwefelsäure für Fallen genutzt werden oder als Müllvernichter dienen.
 
