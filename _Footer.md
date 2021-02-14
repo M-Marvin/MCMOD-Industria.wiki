@@ -12,7 +12,7 @@ _Baumaterial:_
 
 _Maschinen_:
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/itemblock/fluid_pipe.png)
-[Rohr](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/itemblock/fluid_pipe.png)
+[Rohr](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Rohr)
 
 > **Items**
 
