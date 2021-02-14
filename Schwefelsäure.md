@@ -17,6 +17,10 @@ Stirbt der Spieler durch Schwefelsäure, lauten die Todesmeldungen:
 * `Spieler` wurde aufgelöst.
 * `Spieler` wurde aufgelöst beim Kampf gegen `Gegner`.
 
+**Datenwerte**
+* `sulfuric_acidbucket` für den Eimer Schwefelsäure
+* `sulfuric_acid` für die ausgeschüttete Flüssigkeit
+
 ### Herstellung
 In der Mischanlage ergeben 1000mb [Natronlauge](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Natronlauge) zusammen mit 2 Stück [Schwefel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefel) 1000mb Schwefelsäure.
 
