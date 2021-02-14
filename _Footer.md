@@ -10,7 +10,9 @@ _Natur:_
 
 _Baumaterial:_
 
-_Maschinen_
+_Maschinen_:
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/itemblock/fluid_pipe.png)
+[Rohr](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/itemblock/fluid_pipe.png)
 
 > **Items**
 
