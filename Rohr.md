@@ -1,0 +1,34 @@
+**Rohre** sind sich verbindende Blöcke, die genutzt werden, um Flüssigkeiten von einem Ort zum anderen zu transportieren.
+
+> **INHALTSVERZEICHNIS**
+
+> Eigenschaften
+
+> Herstellung
+
+> Verwendung
+
+> Geschichte
+
+### Eigenschaften
+Rohre verbinden sich mit verschiedenen Maschinen und anderen Rohren und formen so eine Verbindung. Dies ermöglicht es, Flüssigkeiten in einer industriellen Produktion einfach zu verschiedenen Maschinen zu transportieren. Um Flüssigkeiten zu transportieren, wird keine elektrische Energie benötigt.
+
+Mit `Shift` + `RMB` können Rohre entleert werden, beispielsweise falls eine falsche Flüssigkeit in das Rohr gelangt ist.
+
+**Blockeigenschaften**
+* `down`, `east`, `north`, `south`, `up` und `west `mit Werten `true` oder `false` für Anschluss an die jeweilige Richtung
+
+**Datenwerte**
+* `fluid_pipe`
+
+### Herstellung
+Aktuell können Rohre nicht hergestellt werden.
+
+### Verwendung
+Rohre werden gebraucht, um Flüssigkeiten zwischen verschiedenen Flüssigkeitsbehältern und Maschinen zu transportieren. Mit einem Ventil kann das Rohr gesperrt werden, was den Flüssigkeitsfluss unterbricht.
+
+Über eine Pumpe können ausgeschüttete Flüssigkeiten in Rohre aufgenommen werden, über einen Flüssigkeitsauslass können sie ausgeschüttet werden.
+
+### Geschichte
+* **0.1-pre** - Rohre hinzugefügt
+* **0.2-pre** - Rohe können mit `Shift` + `RMB` geleert werden.
