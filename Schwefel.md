@@ -20,7 +20,7 @@
 Schwefel wird beim Abbauen von Schwefelerz fallen gelassen. Bei Verwendung einer unverzauberten Spitzhacke werden pro Erz 2-3 Schwefel fallen gelassen. Mit der Verzauberung _Glück_ kann die Ausbeute weiter erhöht werden.
 
 ### Verwendung
-Schwefel kann in der Mischanlage zusammen mit Natronlauge zu [Schwefelsäure](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefels%C3%A4ure) verarbeitet werden. Dabei ergeben 2 Stück Schwefel und 1000 mb Natronlauge eine Menge von 1000 mb Schwefelsäure.
+Schwefel kann in der Mischanlage zusammen mit [Natronlauge](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Natronlauge) zu [Schwefelsäure](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefels%C3%A4ure) verarbeitet werden. Dabei ergeben 2 Stück Schwefel und 1000 mb Natronlauge eine Menge von 1000 mb Schwefelsäure.
 
 9 Stück Schwefel können außerdem zu einem Schwefelblock verarbeitet werden, der es ermöglicht, Schwefel effizienter zu lagern.
 
