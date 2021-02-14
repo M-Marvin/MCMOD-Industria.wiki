@@ -1,0 +1,41 @@
+**Metallblechlatten** sind ein dekoratives Baumaterial, das in verschiedenen Metallarten verfügbar ist und aus Metallplatten besteht.
+
+> _INHALTSVERZEICHNIS_
+
+> Eigenschaften
+
+> Herstellung
+
+> Verwendung
+
+> Geschichte
+
+### Eigenschaften
+Metalllatten sind, ähnlich wie Metallbleche, ein dekoratives Baumaterial. Kupfer-, Eisen- und Zinnblechlatten oxidieren mit der Zeit über 3 Stufen und verändern ihre Farbe. Dies kann durch Überziehen mit Wachs verhindert werden.
+
+**Datenwerte:**
+
+* `aluminium_planks` für Aluminiumblechlatten
+* `bronze_planks` für Bronzeblechlatten
+* `copper_planks` für Kupferblechlatten
+* `eca_planks` für Elektrolytkupferblechlatten
+* `gold_planks` für Goldblechlatten
+* `iron_planks` für Eisenblechlatten
+* `lead_planks` für Bleiblechlatten
+* `monel_planks` für Monelblechlatten
+* `netherite_planks` für Netheritblechlatten
+* `nickel_planks` für Nickelblechlatten
+* `palladium_planks` für Palladiumblechlatten
+* `silver_planks` für Silberblechlatten
+* `tin_planks` für Zinnblechlatten
+* `wolfram_planks` für Wolframblechlatten
+
+### Herstellung
+Metallblechlatten können aktuell nicht hergestellt werden.
+
+### Verwendung
+Metallblechlatten dienen ausschließlich als Baumaterial. Oxidierte Kupfer-, Eisen. oder Zinnblechlatten können in der Schredder zu [Oxiden](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Oxide) zermahlen werden, wodurch sie recycelt werden können.
+
+### Geschichte:
+* **0.3-pre** - Aluminium-, Elektrolytkupferlegierungs- und Stahlblechlatten hinzugefügt.
+* **0.4-pre** _(unveröffentlicht)_ - Texturen von Aluminium-, Elektrolytkupferlegierungs- und Stahlblechlatten verändert
