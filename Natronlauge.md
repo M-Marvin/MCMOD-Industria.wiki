@@ -1,5 +1,7 @@
 **Natronlauge** _(NaOH (aq))_ ist eine Flüssigkeit, die zur Herstellung von [Schwefelsäure](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefels%C3%A4ure) und in der Gewinnung von Bauxit und Wolfram verwendet wird.
 
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/natron_lye_bucket.png)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Natronlauge#eigenschaften)
