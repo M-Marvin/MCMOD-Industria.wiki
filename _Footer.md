@@ -43,6 +43,8 @@ _Herstellung:_
 [Schwefel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefel)
 
 _Werkzeuge & Waffen:_
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/energy_meter.png)
+[Multimeter](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Multimeter)
 
 > **Flüssigkeiten**
 
