@@ -31,4 +31,4 @@ Rohre werden gebraucht, um Flüssigkeiten zwischen verschiedenen Flüssigkeitsbe
 
 ### Geschichte
 * **0.1-pre** - Rohre hinzugefügt
-* **0.2-pre** - Rohe können mit `Shift` + `RMB` geleert werden.
+* **0.2-pre** - Rohre können mit `Shift` + `RMB` geleert werden.
