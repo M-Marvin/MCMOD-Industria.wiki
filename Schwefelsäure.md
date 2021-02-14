@@ -20,7 +20,7 @@ Stirbt der Spieler durch Schwefelsäure, lauten die Todesmeldungen:
 * `Spieler` wurde aufgelöst beim Kampf gegen `Gegner`.
 
 **Datenwerte**
-* `sulfuric_acidbucket` für den Eimer Schwefelsäure
+* `sulfuric_acid_bucket` für den Eimer Schwefelsäure
 * `sulfuric_acid` für die ausgeschüttete Flüssigkeit
 
 ### Herstellung
