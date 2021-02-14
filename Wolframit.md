@@ -2,15 +2,15 @@
 
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Wolframit#eigenschaften)
 
-> Vorkommen
+> [Vorkommen](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Wolframit#vorkommen)
 
-> Gewinnung
+> [Gewinnung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Wolframit#gewinnung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Wolframit#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Wolframit#geschichte)
 
 ### Eigenschaften
 Wolframit verhält sich wie Stein, ist jedoch dunkler und besitzt eine andere Struktur.
