@@ -1,5 +1,7 @@
 **Rohre** sind sich verbindende Blöcke, die genutzt werden, um Flüssigkeiten von einem Ort zum anderen zu transportieren.
 
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/fluid_pipe.png)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Rohr#eigenschaften)
