@@ -18,7 +18,7 @@ Stirbt der Spieler durch Schwefelsäure, lauten die Todesmeldungen:
 * `Spieler` wurde aufgelöst beim Kampf gegen `Gegner`.
 
 ### Herstellung
-In der Mischanlage ergeben 1000mb Natronlauge zusammen mit 2 Stück [Schwefel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefel) 1000mb Schwefelsäure.
+In der Mischanlage ergeben 1000mb [Natronlauge](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Natronlauge) zusammen mit 2 Stück [Schwefel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefel) 1000mb Schwefelsäure.
 
 ### Verwendung
 Schwefelsäure kann in der Mischanlage mit [Oxiden](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Oxide) gemischt werden, um Metalllösungen zu gewinnen. Diese können dann in der Raffinerie zu Metallen verarbeitet werden, um die Ausbeute zu erhöhen. 1000mb Schwefelsäure werden mit einem Stück Oxid gemischt, um 1000mb Lösung zu erhalten.
