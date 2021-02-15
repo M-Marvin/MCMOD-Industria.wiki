@@ -1,5 +1,7 @@
 **Salzkraut** ist eine in trockenen Gebieten anzutreffende Pflanze, die auch als Nahrungsmittel dient.
 
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/BlockRenders/Salzkraut.gif)
+
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/salsola.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/salsola_seeds.png)
 
