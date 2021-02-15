@@ -1,5 +1,7 @@
 **Metallblechlatten** sind ein dekoratives Baumaterial, das in verschiedenen Metallarten verfügbar ist und aus Metallplatten besteht.
 
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/BlockRenders/Blechlatten_normal.gif)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechlatten#eigenschaften)
