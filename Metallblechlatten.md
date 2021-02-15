@@ -18,7 +18,7 @@ Metalllatten sind, ähnlich wie Metallbleche, ein dekoratives Baumaterial. Kupfe
 * `aluminium_planks` für Aluminiumblechlatten
 * `bronze_planks` für Bronzeblechlatten
 * `copper_planks` für Kupferblechlatten
-* `eca_planks` für Elektrolytkupferlegierungsblechlatten
+* `electrolyt_copper_planks` [sic!] für Elektrolytkupferlegierungsblechlatten
 * `gold_planks` für Goldblechlatten
 * `iron_planks` für Eisenblechlatten
 * `lead_planks` für Bleiblechlatten
