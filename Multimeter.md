@@ -1,5 +1,7 @@
 Das **Multimeter** ist ein Werkzeug, das dazu dient, Daten über elektrische Energie abzulesen.
 
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/energy_meter.png)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Multimeter#eigenschaften)
