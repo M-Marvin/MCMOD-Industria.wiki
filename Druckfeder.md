@@ -2,13 +2,13 @@ Die **Druckfeder** ist ein Gegenstand, der benötigt wird, um verschiedene techn
 
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Druckfeder#eigenschaften)
 
-> Herstellung
+> [Herstellung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Druckfeder#herstellung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Druckfeder#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Druckfeder#geschichte)
 
 ### Eigenschaften
 
