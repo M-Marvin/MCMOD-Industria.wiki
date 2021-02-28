@@ -32,6 +32,8 @@ _Natur:_
 [Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut)
 
 _Herstellung:_
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/spring.png)
+[Druckfeder](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Druckfeder) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/copper_oxid.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/iron_oxid.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/tin_oxid.png)
