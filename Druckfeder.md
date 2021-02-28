@@ -12,6 +12,8 @@ Die **Druckfeder** ist ein Gegenstand, der benötigt wird, um verschiedene techn
 
 ### Eigenschaften
 
+**Datenwerte**
+
 * `spring`
 
 ### Herstellung
