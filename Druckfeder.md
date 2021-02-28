@@ -1,0 +1,24 @@
+Die **Druckfeder** ist ein Gegenstand, der benötigt wird, um verschiedene technische Bauteile herzustellen.
+
+> **INHALTSVERZEICHNIS**
+
+> Eigenschaften
+
+> Herstellung
+
+> Verwendung
+
+> Geschichte
+
+### Eigenschaften
+
+* `spring`
+
+### Herstellung
+Druckfedern werden hergestellt, indem eine Eisenplatte mit einer Zange und einem Hammer im Handwerksfeld verarbeitet wird.
+
+### Verwendung
+Aktuell wird die Druckfeder noch nicht verwendet.
+
+### Geschichte
+* **0.4-pre** _(unveröffentlicht)_ - Druckfeder hinzugefügt
