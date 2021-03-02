@@ -1,5 +1,7 @@
 Die **Druckfeder** ist ein Gegenstand, der benötigt wird, um verschiedene technische Bauteile herzustellen.
 
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/spring.png)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Druckfeder#eigenschaften)
