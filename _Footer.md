@@ -17,6 +17,8 @@ _Natur:_
 [Wolframit](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Wolframit) _(unveröffentlicht)_ |
 
 _Baumaterial:_
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/panel_lamp_on.png)
+[Lampenpaneel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Lampenpaneel) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/footer_gifs/metal_planks.gif)
 [Metallblechlatten](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechlatten)
 
