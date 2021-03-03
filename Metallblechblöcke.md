@@ -1,0 +1,39 @@
+**Metallblechblöcke** sind ein Baumaterial, das aus Metallplatten gefertigt wird und in verschiedenen Metallarten verfügbar ist.
+
+> **INHALTSVERZEICHNIS**
+
+> Eigenschaften
+
+> Herstellung
+
+> Verwendung
+
+> Geschichte
+
+### Eigenschaften
+Wie auch [Metallblechlatten](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechlatten) sind Metallblechblöcke ein rein dekoratives Baumaterial. Kupfer-, Eisen- und Zinnblechblöcke oxidieren, wenn sie nicht gewachst werden, mit der Zeit.
+
+**Datenwerte**
+* `aluminium_plates` für Aluminiumblechblock
+* `copper_plates` für Kupferblechblock
+* `electrolyt_copper_plates` [sic!] für Elektrolytkupferlegierungsblechblock
+* `gold_plates` für Goldblechblock
+* `iron_plates` für Eisenblechblock
+* `lead_plates` für Bleiblechblock
+* `monel_plates` für Monelblechblock
+* `netherite_plates` für Netheritblechblock
+* `nickel_plates` für Nickelblechblock
+* `palladium_plates` für Palladiumblechblock
+* `silver_plates` für Silberblechblock
+* `tin_plates` für Zinnblechblock
+* `wolfram_plates` für Wolframblechblock
+
+### Herstellung
+Metallblechblöcke können aktuell nicht hergestellt werden.
+
+### Verwendung
+Metallblechblöcke dienen als Baumaterial. Oxidierte Eisen-, Kupfer- oder Zinnblechblöcke können zur Rückgewinnung der jeweiligen [Oxide](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Oxide) in der Schredder zerkleinert werden, um die Materialien zu recyclen.
+
+### Geschichte
+* **0.1-pre** - Metallplattenblock hinzugefügt, ähnelt dem Leitstein
+* **0.4-pre** _(unveröffentlicht)_ - Aluminium-, Kupfer-, Elektrolytkupferlegierungs-, Gold-, Eisen-, Monel-, Netherit-, Nickel-, Palladium-, Silber-, Zinn- und Wolframblechblock hinzugefügt
