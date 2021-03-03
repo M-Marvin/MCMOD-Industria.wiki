@@ -29,7 +29,9 @@ _Maschinen_:
 _Natur:_
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola_seeds.png)
-[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut)
+[Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) |
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/sulfur.png)
+[Schwefel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefel)
 
 _Herstellung:_
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/spring.png)
@@ -42,9 +44,8 @@ _Herstellung:_
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/pure_nickel.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/pure_palladium.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/pure_silver.png)
-[Reine Metalle](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Reine-Metalle) _(unveröffentlicht)_ |
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/sulfur.png)
-[Schwefel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefel)
+[Reine Metalle](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Reine-Metalle) _(unveröffentlicht)_
+
 
 _Werkzeuge & Waffen:_
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/energy_meter.png)
