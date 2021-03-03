@@ -1,8 +1,8 @@
 **Oxide** sind ein Zwischenprodukt bei der industriellen Gewinnung von Eisen, Kupfer und Zinn aus Erzen, die auch beim Schreddern verwitterter Metallteile entstehen.
 
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/iron_oxide.png)
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/copper_oxide.png)
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/tin_oxide.png)
+![Eisenoxid](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/iron_oxide.png)
+![Kupferoxid](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/copper_oxide.png)
+![Zinnoxid](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/tin_oxide.png)
 
 > **INHALTSVERZEICHNIS**
 
