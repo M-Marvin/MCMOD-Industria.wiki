@@ -13,7 +13,7 @@
 >[Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechlatten#geschichte)
 
 ### Eigenschaften
-Metalllatten sind, ähnlich wie Metallbleche, ein dekoratives Baumaterial. Kupfer-, Eisen- und Zinnblechlatten oxidieren mit der Zeit über 3 Stufen und verändern ihre Farbe. Dies kann durch Überziehen mit Wachs verhindert werden.
+Metallblechlatten sind, ähnlich wie [Metallblechblöcke](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechbl%C3%B6cke), ein dekoratives Baumaterial. Kupfer-, Eisen- und Zinnblechlatten oxidieren mit der Zeit über 3 Stufen und verändern ihre Farbe. Dies kann durch Überziehen mit Wachs verhindert werden.
 
 **Datenwerte:**
 
