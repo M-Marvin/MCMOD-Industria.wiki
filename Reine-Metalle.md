@@ -1,9 +1,9 @@
 **Reine Metalle** sind Zwischenprodukte, die bei der industriellen Metallgewinnung von nicht-[oxidierenden](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Oxide) Metallen entstehen. Außerdem fallen sie beim Recyclen von Metallprodukten an.
 
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/gold.png)
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/nickel.png)
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/palladium.png)
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/silver.png)
+![Reines Gold](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/gold.png)
+![Reines Nickel](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/nickel.png)
+![Palladium](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/palladium.png)
+![Silber](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/silver.png)
 
 > **INHALTSVERZEICHNIS**
 
