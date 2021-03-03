@@ -2,13 +2,13 @@
 
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechbl%C3%B6cke#eigenschaften)
 
-> Herstellung
+> [Herstellung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechbl%C3%B6cke#herstellung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechbl%C3%B6cke#eigenschaften)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechbl%C3%B6cke#geschichte)
 
 ### Eigenschaften
 Wie auch [Metallblechlatten](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechlatten) sind Metallblechblöcke ein rein dekoratives Baumaterial. Kupfer-, Eisen- und Zinnblechblöcke oxidieren, wenn sie nicht gewachst werden, mit der Zeit.
