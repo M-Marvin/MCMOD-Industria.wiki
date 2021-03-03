@@ -1,6 +1,6 @@
 **Schwefel** ist ein pulverförmiges gelbes Mineral, das vor allem für die Herstellung von [Schwefelsäure](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefels%C3%A4ure) genutzt wird.
 
-![Schwefel](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/sulfur.png)
+![Schwefel](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/nature/sulfur.png)
 
 > **INHALTSVERZEICHNIS**
 
