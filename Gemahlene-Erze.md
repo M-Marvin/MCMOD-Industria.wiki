@@ -1,0 +1,41 @@
+**Gemahlene Erze** sind Zwischenprodukte, die bei der industriellen Metallgewinnung aus Erzen entstehen.
+
+> **INHALTSVERZEICHNIS**
+
+> Eigenschaften
+
+> Gewinnung
+
+> Verwendung
+
+> Geschichte
+
+### Eigenschaften
+
+**Datenwerte**
+
+* `crushed_copper_ore` für gemahlenes Kupfererz
+* `crushed_gold_ore` für gemahlenes Golderz
+* `crushed_iron_ore` für gemahlenes Eisenerz
+* `crushed_lead_ore` für gemahlenes Bleierz
+* `crushed_nickel_ore` für gemahlenes Nickelerz
+* `crushed_palladium_ore` für gemahlenes Palladiumerz
+* `crushed_silver_ore` für gemahlenes Silbererz
+* `crushed_tin_ore` für gemahlenes Zinnerz
+
+### Gewinnung
+Gemahlene Erze entstehen durch das Zerkleinern von Erzen in der Schredder. Pro Erzblock entsteht genau eine Einheit gemahlenes Erz.
+
+Die Metalle Aluminium und Wolfram werden durch andere Verfahren gewonnen, die entsprechenden Äquivalente sind gemahlenes Bauxit und gemahlenes Wolframit.
+
+### Verwendung
+In der industriellen Metallproduktion stellen gemahlene Erze den ersten Zwischenschritt dar. Sie können auf drei Wege weiter verarbeitet werden:
+
+Die erste Möglichkeit besteht darin, sie in der Waschanlage zu waschen, wobei Steinstaub, gewaschene Erze und kleine Metall-Pulverhäufchen erhalten werden.
+
+Man kann auch direkt zur Thermalzentrifuge übergehen, wo statt Steinstaub Schlacke gewonnen wird und statt gewaschenen Erzen direkt die reinen Metalle. Dabei geht jedoch der Nebenertrag an kleinen Metall-Pulverhäufchen verloren.
+
+Alternativ kann ein gemahlenes Erz in einem normalen Ofen zu einem Barren des jeweiligen Metalls geschmolzen werden.
+
+### Geschichte
+* **0.4-pre** _(unveröffentlicht)_ - Gemahlenes Kupfer-, Gold-, Eisen-, Nickel-, Palladium-, Silber- und Zinnerz hinzugefügt.
