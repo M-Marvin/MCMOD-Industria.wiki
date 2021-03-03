@@ -2,13 +2,13 @@
 
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze#eigenschaften)
 
-> Gewinnung
+> [Gewinnung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze#gewinnung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze#geschichte)
 
 ### Eigenschaften
 
@@ -33,7 +33,7 @@ In der industriellen Metallproduktion stellen gemahlene Erze den ersten Zwischen
 
 Die erste Möglichkeit besteht darin, sie in der Waschanlage zu waschen, wobei Steinstaub, gewaschene Erze und kleine Metall-Pulverhäufchen erhalten werden.
 
-Man kann auch direkt zur Thermalzentrifuge übergehen, wo statt Steinstaub Schlacke gewonnen wird und statt gewaschenen Erzen direkt die reinen Metalle. Dabei geht jedoch der Nebenertrag an kleinen Metall-Pulverhäufchen verloren.
+Man kann auch direkt zur Thermalzentrifuge übergehen, wo statt Steinstaub Schlacke gewonnen wird und statt gewaschenen Erzen direkt die [reinen Metalle](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Reine-Metalle) beziehungsweise [Oxide](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Oxide). Dabei geht jedoch der Nebenertrag an kleinen Metall-Pulverhäufchen verloren.
 
 Alternativ kann ein gemahlenes Erz in einem normalen Ofen zu einem Barren des jeweiligen Metalls geschmolzen werden.
 
