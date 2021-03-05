@@ -12,6 +12,13 @@
 
 ### Eigenschaften
 
+Daten (Item)|Werte
+-|-
+Kreativmodus-Kategorie|Werkstoffe
+Strahlung|Nein
+Haltbarkeit|Nein
+Stapelbar|64
+
 **Datenwerte**
 
 * `crushed_copper_ore` für gemahlenes Kupfererz
