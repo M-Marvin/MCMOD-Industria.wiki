@@ -1,5 +1,7 @@
 **Metallblechblöcke** sind ein Baumaterial, das aus Metallplatten gefertigt wird und in verschiedenen Metallarten verfügbar ist.
 
+![Metallblechblöcke](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/block_renders/179x199_Blechbl%C3%B6cke_normal.gif)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechbl%C3%B6cke#eigenschaften)
@@ -15,6 +17,7 @@ Wie auch [Metallblechlatten](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metal
 
 **Datenwerte**
 * `aluminium_plates` für Aluminiumblechblock
+* `bronze_plates` für Bronzeblechblock
 * `copper_plates` für Kupferblechblock
 * `electrolyt_copper_plates` [sic!] für Elektrolytkupferlegierungsblechblock
 * `gold_plates` für Goldblechblock
@@ -25,6 +28,8 @@ Wie auch [Metallblechlatten](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metal
 * `nickel_plates` für Nickelblechblock
 * `palladium_plates` für Palladiumblechblock
 * `silver_plates` für Silberblechblock
+* `steel_plates` für Stahlblechblock
+* `redstone_alloy_plates` für Redstonelegeriungsblechblock
 * `tin_plates` für Zinnblechblock
 * `wolfram_plates` für Wolframblechblock
 
