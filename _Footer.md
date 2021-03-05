@@ -2,6 +2,7 @@
 
 > **Allgemeine Infos**
 
+[Tabellenvorlagen](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Tabellenvorlagen) |
 [Test-Seite](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Tabellentest)
 
 > **Blöcke**
