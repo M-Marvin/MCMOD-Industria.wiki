@@ -16,6 +16,14 @@
 > [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Reine-Metalle#geschichte)
 
 ### Eigenschaften
+
+Daten (Item)|Werte
+-|-
+Kreativmodus-Kategorie|Werkstoffe
+Strahlung|Nein
+Haltbarkeit|Nein
+Stapelbar|64
+
 **Datenwerte**
 
 * `pure_gold` für reines Gold
