@@ -15,7 +15,7 @@
 ### Eigenschaften
 Schwefelsäure ist eine gelbliche Flüssigkeit, die dauerhaft Dampfpartikel abgibt. Berührt der Spieler oder eine Kreatur sie, nimmt er oder sie pro Sekunde 2 (![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/Symbols/InventoryIcons/heart_full.png)) Schaden und erhält den Effekt ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/Symbols/EffectIcons/poison.png ) Vergiftung für 10 Sekunden.
 
-**ausgeschütette Schwefelsäure**
+**ausgeschüttete Schwefelsäure**
 
 Daten (Block)|Werte
 -|-
