@@ -12,6 +12,7 @@ Verbrennt|[Ja oder Nein]
 Verschiebbar|[Ja oder Nein]
 Explosionswiderstand|[x]
 Härte|[x]
+Stromverbrauch|[Wert] W
 benötigtes Werkzeug|[keins oder Werkzeug]
 Stapelbar|[x]
 Drops|[Drop-Item-Liste]
