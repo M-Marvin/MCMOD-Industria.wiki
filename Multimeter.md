@@ -14,6 +14,13 @@ Das **Multimeter** ist ein Werkzeug, das dazu dient, Daten über elektrische Ene
 
 ### Eigenschaften
 
+Daten (Item)|Werte
+-|-
+Kreativmodus-Kategorie|Werkzeuge
+Strahlung|Nein
+Haltbarkeit|Nein
+Stapelbar|1
+
 **Datenwerte**
 * `energy_meter`
 
