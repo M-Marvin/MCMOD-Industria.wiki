@@ -14,6 +14,13 @@ Die **Druckfeder** ist ein Gegenstand, der benötigt wird, um verschiedene techn
 
 ### Eigenschaften
 
+Daten (Item)|Werte
+-|-
+Kreativmodus-Kategorie|Werkstoffe
+Strahlung|Nein
+Haltbarkeit|Nein
+Stapelbar|64
+
 **Datenwerte**
 
 * `spring`
