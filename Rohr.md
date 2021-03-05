@@ -15,6 +15,22 @@
 ### Eigenschaften
 Rohre verbinden sich mit verschiedenen Maschinen und anderen Rohren und formen so eine Verbindung. Dies ermöglicht es, Flüssigkeiten in einer industriellen Produktion einfach zu verschiedenen Maschinen zu transportieren. Um Flüssigkeiten zu transportieren, wird keine elektrische Energie benötigt.
 
+Daten (Block)|Werte
+-|-
+Kreativmodus-Kategorie|Maschinen
+Schwerkraft|Nein
+Lichtlevel|0
+Entflammbar|Nein
+Verbrennt|Nein
+Verschiebbar|Nein
+Explosionswiderstand|WIP
+Härte|2
+Stromverbrauch|Nein
+Strahlung|Nein
+benötigtes Werkzeug|WIP
+Stapelbar|64
+Drops|sich selbst
+
 Mit `Shift` + `RMB` können Rohre entleert werden, beispielsweise falls eine falsche Flüssigkeit in das Rohr gelangt ist.
 
 Dies betrifft aber nur den angeklickten Block.
