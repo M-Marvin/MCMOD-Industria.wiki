@@ -15,6 +15,13 @@
 > [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Oxide#geschichte)
 
 ### Eigenschaften
+
+Daten (Item)|Werte
+-|-
+Kreativmodus-Kategorie|Werkstoffe
+Strahlung|Nein
+Haltbarkeit|Nein
+Stapelbar|64
 **Datenwerte**
 
 * `iron_oxid` für das Eisenoxid
