@@ -1,5 +1,8 @@
 **Bauxit** ist ein rötliches Gestein, aus dem in einem komplexen Verfahren Aluminium gewonnen werden kann. **Bauxithaltiger Stein** ist ein Stein, in dem Spuren von Bauxit gefunden werden können.
 
+![Bauxit](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/block_renders/179x199_Bauxit.png)
+![Bauxithaltiger Stein](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/block_renders/179x199_Bauxithaltiger%20Stein.png)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Bauxit#eigenschaften)
