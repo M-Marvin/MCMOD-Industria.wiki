@@ -15,6 +15,22 @@
 ### Eigenschaften
 Wolframit verhält sich wie Stein, ist jedoch dunkler und besitzt eine andere Struktur.
 
+Daten|Werte
+-|-
+Kreativmodus-Kategorie|Baumaterial
+Schwerkraft|Nein
+Lichtlevel|0
+Entflammbar|Nein
+Verbrennt|Nein
+Verschiebbar|Ja
+Explosionswiderstand|WIP
+Härte|1,5
+Stromverbrauch|Nein
+Strahlung|Nein
+benötigtes Werkzeug|WIP
+Stapelbar|64
+Drops|sich selbst
+
 **Datenwerte**
 
 * `wolframit` für Wolframit
