@@ -15,6 +15,33 @@
 ### Eigenschaften
 Schwefelsäure ist eine gelbliche Flüssigkeit, die dauerhaft Dampfpartikel abgibt. Berührt der Spieler oder eine Kreatur sie, nimmt er oder sie pro Sekunde 2 (![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/Symbols/InventoryIcons/heart_full.png)) Schaden und erhält den Effekt ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/Symbols/EffectIcons/poison.png ) Vergiftung für 10 Sekunden.
 
+**ausgeschütette Schwefelsäure**
+
+Daten (Block)|Werte
+-|-
+Kreativmodus-Kategorie|Werkstoffe (Eimer)
+Schwerkraft|Nein
+Lichtlevel|0
+Entflammbar|Nein
+Verbrennt|Nein
+Verschiebbar|Wird Zerstört
+Explosionswiderstand|100
+Härte|-1
+Stromverbrauch|Nein
+Strahlung|Nein
+benötigtes Werkzeug|Eimer
+Stapelbar|1 (Eimer)
+Drops|keine
+
+**Eimer Schwefelsäure**
+
+Daten (Item)|Werte
+-|-
+Kreativmodus-Kategorie|Werkstoffe
+Strahlung|Nein
+Haltbarkeit|Nein
+Stapelbar|1
+
 Stirbt der Spieler durch Schwefelsäure, lauten die Todesmeldungen:
 * `Spieler` wurde aufgelöst.
 * `Spieler` wurde aufgelöst beim Kampf gegen `Gegner`.
