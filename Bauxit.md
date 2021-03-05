@@ -18,6 +18,22 @@
 ### Eigenschaften
 Bauxit verhält sich wie Stein. Es besitzt ein Muster, welches Diorit ähnelt, ist jedoch anders gefärbt.
 
+Daten|Werte
+-|-
+Kreativmodus-Kategorie|Baumaterial
+Schwerkraft|Nein
+Lichtlevel|0
+Entflammbar|Nein
+Verbrennt|Nein
+Verschiebbar|Ja
+Explosionswiderstand|1,5
+Härte|1,5
+Stromverbrauch|Nein
+Strahlung|Nein
+benötigtes Werkzeug|WIP
+Stapelbar|64
+Drops|sich selbst
+
 **Datenwerte**
 
 * `bauxit` für Bauxit
