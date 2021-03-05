@@ -1,6 +1,6 @@
 **Metallblechlatten** sind ein dekoratives Baumaterial, das in verschiedenen Metallarten verfügbar ist und aus Metallplatten besteht.
 
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/block_renders/Blechlatten_normal.gif)
+![Metallblechlatten](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/block_renders/180x200_Blechlatten_normal.gif)
 
 > **INHALTSVERZEICHNIS**
 
@@ -29,6 +29,8 @@ Metallblechlatten sind, ähnlich wie [Metallblechblöcke](https://github.com/M-M
 * `nickel_planks` für Nickelblechlatten
 * `palladium_planks` für Palladiumblechlatten
 * `silver_planks` für Silberblechlatten
+* `steel_planks` für Stahlblechlatten
+* `redstone_alloy_planks` für Redstonelegierungsblechlatten
 * `tin_planks` für Zinnblechlatten
 * `wolfram_planks` für Wolframblechlatten
 
