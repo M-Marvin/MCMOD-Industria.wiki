@@ -17,7 +17,6 @@ Strahlung|[Nein oder x] Bl
 benötigtes Werkzeug|[keins oder Werkzeug]
 Stapelbar|[x]
 Drops|[Drop-Item-Liste]
-Datenwerte|redtec:[Datenwert]
 
 ### Item
 
@@ -27,4 +26,3 @@ Kreativmodus-Kategorie|[Kategorie]
 Strahlung|[Nein oder x] Bl
 Haltbarkeit|[Nein oder x]
 Stapelbar|[x]
-Datenwerte|redtec:[Datenwert]
