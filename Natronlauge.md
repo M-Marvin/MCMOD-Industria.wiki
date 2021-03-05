@@ -15,6 +15,33 @@
 ### Eigenschaften
 Natronlauge ist eine weiße bis graue trübe Flüssigkeit, aus der Dampfpartikel aufsteigen. Bei Kontakt mit der Lauge nehmen Spieler und Kreaturen pro Sekunde 1/2 (![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/Symbols/InventoryIcons/heart_half.png)) Schaden. Außerdem erhalten sie den Effekt ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/Symbols/EffectIcons/poison.png) Vergiftung I für 5 Sekunden.
 
+**ausgeschütette Natronlauge**
+
+Daten (Block)|Werte
+-|-
+Kreativmodus-Kategorie|Werkstoffe (Eimer)
+Schwerkraft|Nein
+Lichtlevel|0
+Entflammbar|Nein
+Verbrennt|Nein
+Verschiebbar|Wird Zerstört
+Explosionswiderstand|100
+Härte|-1
+Stromverbrauch|Nein
+Strahlung|Nein
+benötigtes Werkzeug|Eimer
+Stapelbar|1 (Eimer)
+Drops|keine
+
+**Eimer Natronlauge**
+
+Daten (Item)|Werte
+-|-
+Kreativmodus-Kategorie|Werkstoffe
+Strahlung|Nein
+Haltbarkeit|Nein
+Stapelbar|1
+
 Stirbt der Spieler durch Kontakt mit Natronlauge, lauten die möglichen Todesmeldungen:
 * `Spieler` wurde aufgelöst.
 * `Spieler` wurde aufgelöst beim Kampf gegen `Gegner`.
