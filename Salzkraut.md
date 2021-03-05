@@ -20,6 +20,43 @@
 ### Eigenschaften
 Salzkraut ist ein unsolider Block, der nur auf verschiedenen Sandarten und auf grober Erde platziert werden kann. Spieler und Mobs können ihn durchqueren.
 
+**Salzkrautpflanze**
+
+Daten (Block)|Werte
+-|-
+Kreativmodus-Kategorie|Werkstoffe (Samen)
+Schwerkraft|Nein
+Lichtlevel|0
+Entflammbar|Nein
+Verbrennt|Nein
+Verschiebbar|Droppt
+Explosionswiderstand|0
+Härte|0
+Stromverbrauch|Nein
+Strahlung|Nein
+benötigtes Werkzeug|keins
+Stapelbar|64 (Samen)
+Drops|1 Salzkrautsamen
+Drops (reif)|1-3 Salzkrautsamen und 1-3 Salzkraut
+
+**Salzkrautsamen**
+
+Daten (Item)|Werte
+-|-
+Kreativmodus-Kategorie|Werkstoffe
+Strahlung|Nein
+Haltbarkeit|Nein
+Stapelbar|64
+
+**Salzkraut**
+
+Daten (Item)|Werte
+-|-
+Kreativmodus-Kategorie|Werkstoffe
+Strahlung|Nein
+Haltbarkeit|Nein
+Stapelbar|64
+
 **Blockeigenschaften**
 * `stage` mit Werten `0` bis `3` für das Wachstumsstadium der Pflanze
 
