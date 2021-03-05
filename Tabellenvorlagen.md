@@ -2,7 +2,7 @@ Diese Seite enthält **Vorlagen für Tabellen** im Wiki.
 
 ### Block
 
-Daten|Werte
+Daten (Block)|Werte
 -|-
 Kreativmodus-Kategorie|[Kategorie]
 Schwerkraft|[Ja oder Nein]
@@ -20,7 +20,7 @@ Drops|[Drop-Item-Liste]
 
 ### Item
 
-Daten|Werte
+Daten (Item)|Werte
 -|-
 Kreativmodus-Kategorie|[Kategorie]
 Strahlung|[Nein oder x] Bl
