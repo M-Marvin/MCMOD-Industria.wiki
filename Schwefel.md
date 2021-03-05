@@ -13,6 +13,14 @@
 > [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefel#geschichte)
 
 ### Eigenschaften
+
+Daten (Item)|Werte
+-|-
+Kreativmodus-Kategorie|Werkstoffe
+Strahlung|Nein
+Haltbarkeit|Nein
+Stapelbar|64
+
 **Datenwerte**
 * `sulfur`
 
