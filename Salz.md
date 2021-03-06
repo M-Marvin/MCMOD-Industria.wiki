@@ -2,13 +2,13 @@ Das Mineral **Salz** _(NaCl)_ wird dazu benötigt, Natrium zu gewinnen und kann 
 
 > **INHALTSVERZECIHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salz#eigenschaften)
 
-> Gewinnung
+> [Gewinnung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salz#gewinnung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salz#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salz#geschichte)
 
 ### Eigenschaften
 
