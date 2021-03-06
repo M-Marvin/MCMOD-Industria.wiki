@@ -1,5 +1,7 @@
 **Rohöl** ist eine flüssige Ressource, die in unterirdischen Blasen gefunden werden kann und die der Ausgangsstoff für die Herstellung von Kunststoff ist.
 
+![Rohöleimer](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/fluid_buckets/raw_oil_bucket.png)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Roh%C3%B6l#eigenschaften)
