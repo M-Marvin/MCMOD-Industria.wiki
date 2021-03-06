@@ -62,6 +62,8 @@ _Werkzeuge & Waffen:_
 
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/natron_lye_bucket.png)
 [Natronlauge](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Natronlauge) _(unveröffentlicht)_ |
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/raw_oil_bucket.png)
+[Rohöl](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Roh%C3%B6l) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/sulfuric_acid_bucket.png)
 [Schwefelsäure](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefels%C3%A4ure)
 
