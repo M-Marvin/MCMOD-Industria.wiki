@@ -47,8 +47,8 @@ _Herstellung:_
 [Gemahlene Erze](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/rubber.png)
 [Gummi](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gummi) |
-[Kunststoffpellet](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Kunststoffpellet)
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/plastic_pellets.png) |
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/plastic_pellets.png)
+[Kunststoffpellet](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Kunststoffpellet) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/copper_oxid.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/iron_oxid.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/tin_oxid.png)
