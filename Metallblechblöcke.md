@@ -15,6 +15,22 @@
 ### Eigenschaften
 Wie auch [Metallblechlatten](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechlatten) sind Metallblechblöcke ein rein dekoratives Baumaterial. Kupfer-, Eisen- und Zinnblechblöcke oxidieren, wenn sie nicht gewachst werden, mit der Zeit.
 
+Daten (Block)|Werte
+-|-
+Kreativmodus-Kategorie|Baumaterial
+Schwerkraft|Nein
+Lichtlevel|0
+Entflammbar|Nein
+Verbrennt|Nein
+Verschiebbar|Ja
+Explosionswiderstand|**Netheritblechlatten:** <br>600 <br> <br>**alle anderen:** <br> 3
+Härte|**Netheritblechlatten:** <br>25 <br> <br>**alle anderen:** <br> 2,5
+Stromverbrauch|Nein
+Strahlung|Nein
+benötigtes Werkzeug|Spitzhacke
+Stapelbar|64
+Drops|sich selbst
+
 **Datenwerte**
 * `aluminium_plates` für Aluminiumblechblock
 * `bronze_plates` für Bronzeblechblock
