@@ -26,3 +26,13 @@ Kreativmodus-Kategorie|[Kategorie]
 Strahlung|[Nein oder x] Bl
 Haltbarkeit|[Nein oder x]
 Stapelbar|[x]
+
+### Kreatur
+
+Daten (Kreatur)|Werte
+-|-
+Lebensenergie|[x]
+Größe|Höhe:[x]; Breite:[x]
+Spawn|[Spawnorte]
+Drops|[Dropliste]
+Erfahrung|[x]
