@@ -42,7 +42,9 @@ _Herstellung:_
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/spring.png)
 [Druckfeder](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Druckfeder) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/footer_gifs/crushed_ores.gif)
-[Gemahlene Erze](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze) _(unveröffentlicht)_|
+[Gemahlene Erze](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze) _(unveröffentlicht)_ |
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/rubber.png)
+[Gummi](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gummi) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/copper_oxid.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/iron_oxid.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/tin_oxid.png)
