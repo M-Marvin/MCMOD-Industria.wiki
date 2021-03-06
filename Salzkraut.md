@@ -36,8 +36,7 @@ Stromverbrauch|Nein
 Strahlung|Nein
 benötigtes Werkzeug|keins
 Stapelbar|64 (Samen)
-Drops|1 Salzkrautsamen
-Drops (reif)|1-3 Salzkrautsamen und 1-3 Salzkraut
+Drops|**Stufe 0-2:** <br>1 Salzkrautsamen <br> <br>**Stufe 3:** <br>1-3 Salzkrautsamen <br>1-3 Salzkraut
 
 **Salzkrautsamen**
 
