@@ -15,7 +15,7 @@ _Natur:_
 [Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/wolframit.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/wolframit_ore.png)
-[Wolframit](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Wolframit) _(unveröffentlicht)_ |
+[Wolframit](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Wolframit) |
 
 _Baumaterial:_
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/panel_lamp_on.png)
@@ -32,6 +32,8 @@ _Maschinen_:
 > **Items**
 
 _Natur:_
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salt.png)
+[Salz](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salz) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/salsola_seeds.png)
 [Salzkraut](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salzkraut) |
@@ -42,7 +44,7 @@ _Herstellung:_
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/spring.png)
 [Druckfeder](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Druckfeder) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/footer_gifs/crushed_ores.gif)
-[Gemahlene Erze](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze) _(unveröffentlicht)_ |
+[Gemahlene Erze](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/rubber.png)
 [Gummi](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gummi) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/copper_oxid.png)
@@ -53,7 +55,7 @@ _Herstellung:_
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/pure_nickel.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/pure_palladium.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/pure_silver.png)
-[Reine Metalle](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Reine-Metalle) _(unveröffentlicht)_
+[Reine Metalle](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Reine-Metalle)
 
 
 _Werkzeuge & Waffen:_
