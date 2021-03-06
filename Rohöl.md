@@ -2,13 +2,13 @@
 
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Roh%C3%B6l#eigenschaften)
 
-> Gewinnung
+> [Gewinnung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Roh%C3%B6l#gewinnung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Roh%C3%B6l#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Roh%C3%B6l#geschichte)
 
 ### Eigenschaften
 Rohöl ist eine schwarze Flüssigkeit, die sich nach dem Ausschütten in einem Radius von 3 Blöcken ausbreitet.
