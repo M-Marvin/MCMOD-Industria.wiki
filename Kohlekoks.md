@@ -2,13 +2,13 @@
 
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Kohlekoks#eigenschaften)
 
-> Herstellung
+> [Herstellung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Kohlekoks#herstellung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Kohlekoks#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Kohlekoks#geschichte)
 
 ### Eigenschaften
 
@@ -25,7 +25,7 @@ Stapelbar|64
 
 ### Herstellung
 
-Zur Herstellung von Kohlekoks wird Kohle
+Zur Herstellung von Kohlekoks wird Kohle im Ofen verarbeitet.
 
 ### Verwendung
 
