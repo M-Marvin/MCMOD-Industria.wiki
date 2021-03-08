@@ -47,6 +47,8 @@ _Herstellung:_
 [Gemahlene Erze](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/rubber.png)
 [Gummi](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gummi) |
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/coal_coke.png)
+[Kohlekoks](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Kohlekoks) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/plastic_pellets.png)
 [Kunststoffpellet](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Kunststoffpellet) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/copper_oxid.png)
@@ -67,7 +69,7 @@ _Werkzeuge & Waffen:_
 > **Flüssigkeiten**
 
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/natron_lye_bucket.png)
-[Natronlauge](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Natronlauge) _(unveröffentlicht)_ |
+[Natronlauge](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Natronlauge) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/raw_oil_bucket.png)
 [Rohöl](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Roh%C3%B6l) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/sulfuric_acid_bucket.png)
