@@ -85,7 +85,8 @@ _Beta:_
 [0.1-pre](https://github.com/M-Marvin/MCMOD-RedTec/wiki/0.1-pre) |
 [0.2-pre](https://github.com/M-Marvin/MCMOD-RedTec/wiki/0.2-pre) |
 [0.3-pre](https://github.com/M-Marvin/MCMOD-RedTec/wiki/0.3-pre) |
-[0.4-pre](https://github.com/M-Marvin/MCMOD-RedTec/wiki/0.4-pre)
+[0.4-pre](https://github.com/M-Marvin/MCMOD-RedTec/wiki/0.4-pre) |
+[0.5-pre](https://github.com/M-Marvin/MCMOD-RedTec/wiki/0.5-pre)
 
 _Vollversion:_
 
