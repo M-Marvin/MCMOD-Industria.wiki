@@ -1,4 +1,4 @@
-Mit dem **Transformator** und der **Spule** kann die Spannung von Elektrischer Energie geändert werde.
+Mit dem **Transformator** und der **Spule** kann die Spannung von elektrischer Energie geändert werde.
 
 > **INHALTSVERZEICHNIS**
 
@@ -37,7 +37,7 @@ Stapelbar|64
 Mit dem **Transformator** und der **Spule** kann die Spannung von Elektrischer Energie geändert werde.
 
 Verschiedene Maschinen brauchen verschiedene Spannungen, außerdem kann durch das erhöhen der Spannung der
-Strom gesenkt und somit eine kleinere Leitung zum Transport von elektrischer Energie genutzt werden.
+Strom gesenkt und somit eine kleinere Leitung zum transport von elektrischer Energie genutzt werden.
 
 Um die Spannung zu ändern, werden 2 Transformatoren benötigt, einer als Eingang und einer als Ausgang.
 Die Transformatoren müssen sich berühren oder mit Spulen verbunden sein, um Energie zu transferieren.
@@ -55,9 +55,9 @@ Die maximale Energie die ein Transformator übertragen kann ist begrenzt, kann a
 weiteren Blöcken (Spulen oder Transformatoren) erhöht werden (1000 W pro Block).
 
 Werden mehrere Ausgänge an den Transformator angebaut, Teilt sich die maximale und eingehende Leistung auf die Ausgänge auf.
-z.B: Leistung 3000W (3 Blöcke) 1 Eingang 2 Ausgänge -> max 1500 W pro Ausgang.
+_z.B: Leistung 3000W (3 Blöcke) 1 Eingang 2 Ausgänge -> max 1500 W pro Ausgang_
 Werden mehrere Eingänge an den Transformator angebaut, Addiert sich deren Eingehende Energie.
-z.B: 1 Eingang 500 W + 1 Eingang 300 W -> maximal 800 W am Ausgang
+_z.B: 1 Eingang 500 W + 1 Eingang 300 W -> maximal 800 W am Ausgang_
 
 ### Geschichte
 * **0.1-pre** - Transforamtor hinzugefügt.
