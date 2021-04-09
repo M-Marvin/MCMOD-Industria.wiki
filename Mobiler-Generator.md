@@ -1,14 +1,14 @@
-Der **Mobiler Generator** ist der einfachste, aber auch ineffizienteste Weg elektrische Energie zu gewinnen.
+Der **mobile Generator** ist der einfachste, aber auch ineffizienteste, Weg, elektrische Energie zu gewinnen.
 
 > **INHALTSVERZEICHNIS**
 
-> [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze#eigenschaften)
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Mobiler-Generator#eigenschaften)
 
-> [Gewinnung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze#gewinnung)
+> [Gewinnung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Mobiler-Generator#herstellung)
 
-> [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze#verwendung)
+> [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Mobiler-Generator#verwendung)
 
-> [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze#geschichte)
+> [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Mobiler-Generator#geschichte)
 
 ### Eigenschaften
 
@@ -30,8 +30,8 @@ Drops|sich selbst
 
 **Blockeigenschaften**
 
-* `active` mit den Werten `true` oder `false` ob der Generator an ist.
-* `facing` mit den Werten `north`, `south`, `east` oder `west` für die Richtung in die er zeigt.
+* `active` mit den Werten `true` oder `false` für den Aktivierungszustand des Generators
+* `facing` mit den Werten `north`, `south`, `east` oder `west` für die Richtung des Generators
 
 **Datenwerte**
 
@@ -41,13 +41,9 @@ Drops|sich selbst
 ---
 
 ### Verwendung
-Der Mobile Generator verbrennt Brennstoff (wie bei dem Ofen) um elektrische Energie zu erzeugen.
+Der mobile Generator verbrennt, wie auch ein Ofen, Brennstoff, um elektrische Energie zu erzeugen. Die Besonderheit beim mobilen Generator ist, dass er den Brennstoff langsamer verbrennt, wenn er weniger ausgelastet ist. Andere Generatoren arbeiten immer mit 100% ihrer Leistung.
 
-Die Besonderheit bei dem **Mobilen Generator** ist das er den Brennstoff langsamer verbrennt wenn er weniger ausgelastet ist.
-Andere Generatoren arbeiten immer mit 100%.
-
-Der **Mobile Generator** ist für die Grundversorgung beim beginn des Spiels gedacht, oder als tragbare Energiequelle.
-Er sollte möglichst schnell durch Dampfkraftwerke ersetzt werden, da diese mehr als 5000 Watt liefern und nicht nur 1840 Watt.
+Der mobile Generator ist für die Grundversorgung beim Beginn des Spiels gedacht oder als tragbare Energiequelle. Er sollte möglichst schnell durch andere Kraftwerke ersetzt werden, da mobile Generatoren nur sehr wenig Energie im Vergleich zu anderen Kraftwerken bereitstellen können.
 
 ### Geschichte
-* **0.1-pre** - Mobiler Generator hinzugefügt.
+* **0.1-pre** - Mobiler Generator hinzugefügt
