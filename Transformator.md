@@ -43,7 +43,8 @@ Die maximale Energie, die ein Transformator übertragen kann, ist begrenzt, kann
 
 Werden mehrere Ausgänge an den Transformator angebaut, teilt sich die maximale und eingehende Leistung auf die Ausgänge auf, dazu hier ein Beispiel:
 * _Maximale Leistung von 3000W (3 Blöcke), ein Eingang und zwei Ausgänge -> Maximal übertragbar sind 1500 W pro Ausgang._
-* _Eingehende Energie von 500 W am Eingang -> 250W sind pro Ausgang nutzbar._<br>
+* _Eingehende Energie von 500 W am Eingang -> 250W sind pro Ausgang nutzbar._
+
 Werden mehrere Eingänge an den Transformator angebaut, Addiert sich deren eingehende Energie:
 * _Maximale Leistung von 3000W (3 Blöcke), zwei Eingänge und ein Ausgang -> Maximal übertragbar sind 3000W am Ausgang._<br>
 * _Ein Eingang mit 500 W und ein Eingang mit 300 W -> Maximal 800 W sind am Ausgang übertragbar._<br>
