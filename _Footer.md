@@ -26,6 +26,8 @@ _Baumaterial:_
 [Metallblechlatten](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechlatten)
 
 _Maschinen_:
+![Generator](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/generator_front.png)
+[Mobiler Generator](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Mobiler-Generator) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/itemblock/fluid_pipe.png)
 [Rohr](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Rohr) |
 [Spule](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Transformator) |
