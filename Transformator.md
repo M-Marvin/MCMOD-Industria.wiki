@@ -40,22 +40,22 @@ Stapelbar|64
 
 ### Verwendung
 Verschiedene Maschinen brauchen verschiedene Spannungen, außerdem kann durch das erhöhen der Spannung der
-Strom gesenkt und somit eine kleinere Leitung zum transport von elektrischer Energie genutzt werden.
+Strom gesenkt und somit eine kleinere Leitung zum transport von elektrischer Energie genutzt werden.<br>
 
-Um die Spannung zu ändern, werden 2 Transformatoren benötigt, einer als Eingang und einer als Ausgang.
-Die Transformatoren müssen sich berühren oder mit Spulen verbunden sein, um Energie zu transferieren.
+Um die Spannung zu ändern, werden 2 Transformatoren benötigt, einer als Eingang und einer als Ausgang.<br>
+Die Transformatoren müssen sich berühren oder mit Spulen verbunden sein, um Energie zu transferieren.<br>
 
-Der Eingang wird auf die gewünschte Eingangsspannung (Shift + Rechtsklick mit leerer Hand) und den Modus "Eingang" (Rechtsklick) eingestellt.
-Den Modus (Eingang/Ausgang) erkennt man an den Pfeilen, die eingestellte Spannung wenn man ihn mit F3 anschaut (WIP).
-Den zweiten Transformator stellt man auf die gewünschte Ausgangsspannung ein.
+Der Eingang wird auf die gewünschte Eingangsspannung (Shift + Rechtsklick mit leerer Hand) und den Modus "Eingang" (Rechtsklick) eingestellt.<br>
+Den Modus (Eingang/Ausgang) erkennt man an den Pfeilen, die eingestellte Spannung wenn man ihn mit F3 anschaut (WIP).<br>
+Den zweiten Transformator stellt man auf die gewünschte Ausgangsspannung ein.<br>
 
 Wieviel Energie (in W) der Transformator bereit stellen kann ist von 2 Dingen abhängig:
-Die maximale übertragbare Energie: Wird bestimmt durch die Größe des Transformators (näheres weiter unten).
-Die eingehen Energie: Der Transformator kann an den Ausgängen nur so viel Energie bereitstellen wie er bereit gestellt bekommt.
-Der Transformator nimmt immer so viel Strom auf, wie auf der Ausgangsseite genutzt wird und gibt nie mehr ab als er maximal übertragen kann.
+Die maximale übertragbare Energie: Wird bestimmt durch die Größe des Transformators (näheres weiter unten).<br>
+Die eingehen Energie: Der Transformator kann an den Ausgängen nur so viel Energie bereitstellen wie er bereit gestellt bekommt.<br>
+Der Transformator nimmt immer so viel Strom auf, wie auf der Ausgangsseite genutzt wird und gibt nie mehr ab als er maximal übertragen kann.<br>
 
-Die maximale Energie die ein Transformator übertragen kann ist begrenzt, kann aber durch hinzufügen von 
-weiteren Blöcken (Spulen oder Transformatoren) erhöht werden (1000 W pro Block).
+Die maximale Energie die ein Transformator übertragen kann ist begrenzt, kann aber durch hinzufügen von
+weiteren Blöcken (Spulen oder Transformatoren) erhöht werden (1000 W pro Block).<br>
 
 Werden mehrere Ausgänge an den Transformator angebaut, 
 Teilt sich die maximale und eingehende Leistung auf die Ausgänge auf
