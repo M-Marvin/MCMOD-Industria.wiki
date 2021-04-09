@@ -25,6 +25,11 @@ Strahlung|Nein
 Haltbarkeit|Nein
 Stapelbar|64
 
+**Blockeigenschaften**
+
+* `input` mit den Werten `true` oder `false` für den Modus des Transformators (Eingang/Ausgang) (Nur bei Transformator)
+* `voltage` mit den Werten `low`, `normal`, `high` oder `extrem` für die eingestellte Spannung (Nur bei Transformator)
+
 **Datenwerte**
 
 * `transformator_contact` für den Transformator
