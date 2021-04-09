@@ -54,8 +54,8 @@ Der Transformator nimmt immer so viel Strom auf, wie auf der Ausgangsseite genut
 Die maximale Energie die ein Transformator übertragen kann ist begrenzt, kann aber durch hinzufügen von 
 weiteren Blöcken (Spulen oder Transformatoren) erhöht werden (1000 W pro Block).
 
-Werden mehrere Ausgänge an den Transformator angebaut, Teilt sich die maximale und eingehende Leistung auf die Ausgänge auf.
-z.B: 
+Werden mehrere Ausgänge an den Transformator angebaut, 
+Teilt sich die maximale und eingehende Leistung auf die Ausgänge auf
 _Maximale Leistung 3000W (3 Blöcke) 1 Eingang 2 Ausgänge -> max übertragbar 1500 W pro Ausgang_
 _Eingehende Energie an Eingang 500W -> 250W pro Ausgang nutzbar
 
