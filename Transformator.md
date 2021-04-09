@@ -39,8 +39,6 @@ Stapelbar|64
 ---
 
 ### Verwendung
-Mit dem **Transformator** und der **Spule** kann die Spannung von Elektrischer Energie geändert werde.
-
 Verschiedene Maschinen brauchen verschiedene Spannungen, außerdem kann durch das erhöhen der Spannung der
 Strom gesenkt und somit eine kleinere Leitung zum transport von elektrischer Energie genutzt werden.
 
