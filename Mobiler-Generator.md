@@ -1,4 +1,4 @@
-Der **Mobile Generator** ist der einfachste, aber auch ineffizienteste Weg elektrische Energie zu gewinnen.
+Der **Mobiler Generator** ist der einfachste, aber auch ineffizienteste Weg elektrische Energie zu gewinnen.
 
 > **INHALTSVERZEICHNIS**
 
