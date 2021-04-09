@@ -56,12 +56,11 @@ weiteren Blöcken (Spulen oder Transformatoren) erhöht werden (1000 W pro Block
 
 Werden mehrere Ausgänge an den Transformator angebaut, 
 Teilt sich die maximale und eingehende Leistung auf die Ausgänge auf
-_Maximale Leistung 3000W (3 Blöcke) 1 Eingang 2 Ausgänge -> max übertragbar 1500 W pro Ausgang_
-_Eingehende Energie an Eingang 500W -> 250W pro Ausgang nutzbar
-
+_Maximale Leistung 3000W (3 Blöcke) 1 Eingang 2 Ausgänge -> max übertragbar 1500 W pro Ausgang_<br>
+_Eingehende Energie an Eingang 500W -> 250W pro Ausgang nutzbar_<br>
 Werden mehrere Eingänge an den Transformator angebaut, Addiert sich deren Eingehende Energie.
-_Maximale Leistung 3000W (3 Blöcke) 2 Eingänge 1 Ausgang -> max übertragbar 3000W an Ausgang_
-_1 Eingang 500 W + 1 Eingang 300 W -> maximal 800 W am Ausgang_
+_Maximale Leistung 3000W (3 Blöcke) 2 Eingänge 1 Ausgang -> max übertragbar 3000W an Ausgang_<br>
+_1 Eingang 500 W + 1 Eingang 300 W -> maximal 800 W am Ausgang_<br>
 
 ### Geschichte
 * **0.1-pre** - Transforamtor hinzugefügt.
