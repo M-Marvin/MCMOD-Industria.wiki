@@ -47,26 +47,24 @@ Drops|sich selbst
 [folgt]
 
 ### Verwendung
-Jedes Kabel hat eine eigene maximale Belastbarkeit, sie gibt an, wieviel Strom (in A) ein Kabel Leiten kann.
-Bei jeder Maschine stehen die Werte in der Item Beschreibung.
+Jedes Kabel hat eine eigene maximale Belastbarkeit, sie gibt an, wieviel Strom (in A) ein Kabel leiten kann. Bei jeder Maschine stehen die Werte in der Itembeschreibung.
 
-Die maximale belastbarkeit jeder Leitung steht in der Item Beschreibung.
--|-
+Die maximale Belastbarkeit jeder Leitung steht ebenfalls in der Itembeschreibung.
 **Kabel**|**Belastbarkeit**
+-|-
 Kupferkabel|8A
 Elektrolytkupferkabel|16A
 Aluminiumkabel|32A
 
-Generelle Formel für elektrische Energie:
+Die generelle Formel für elektrische Energie lautet:
 Leistung (in W) = Strom (in A) x Spannung (in V)
 
-Bedeutet, durch erhöhen der Spannung kann der Strom gesenkt werden.
-Will man 1000W mit 24V transportieren bräuchte man eine Leitung die (1000W / 24V =) 41.6A Leiten könnet, das maximum liegt allerdings bei 32A.
-Durch erhöhen der Spannung mit einem Transformator auf z.B. 1000V wird der Strom aber auf (1000W / 1000V =) 1A reduziert, wodurch das einfachste Kabel mit maximal 8A genutzt werden kann.
+Das bedeutet, dass durch Erhöhen der Spannung der Strom gesenkt werden kann.
+Will man 1000W mit 24V transportieren, braucht man eine Leitung, die (1000W / 24V =) 41.6A Leiten könnet, das Maximum liegt allerdings bei 32A.
+Durch Erhöhen der Spannung mit einem Transformator auf beispielsweise 1000V wird der Strom aber auf (1000W / 1000V =) 1A reduziert, wodurch das einfachste Kabel mit maximal 8A genutzt werden kann.
 
-Wird der maximale Strom einer Leitung überschritten, gibt es einen Knall und die Kabel wandeln sich in ein Verbranntes Kabel um.
-Es hat besondere Eigenschaften, wichtig ist, das es noch begrenzt den Strom leitet, und es somit nicht zu einem sofortigen Stromausfall kommt.
-Es lässt jedoch benachbarte brennbare Blöcke Feuer fangen.
+Wird der maximale Strom einer Leitung überschritten, gibt es einen Knall und die Kabel verbrennen.
+Das [verbrannte Kabel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Verbranntes-Kabel) hat besondere Eigenschaften, wichtig ist, dass es noch begrenzt den Strom leitet, und es somit nicht zu einem sofortigen Stromausfall kommt. Es lässt jedoch benachbarte brennbare Blöcke Feuer fangen.
 
 ### Geschichte
 * **0.1-pre** - Kabel hinzugefügt
