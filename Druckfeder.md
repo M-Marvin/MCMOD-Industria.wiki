@@ -32,4 +32,4 @@ Druckfedern werden hergestellt, indem eine Eisenplatte mit einer Zange und einem
 Aktuell wird die Druckfeder noch nicht verwendet.
 
 ### Geschichte
-* **0.4-pre** _(unveröffentlicht)_ - Druckfeder hinzugefügt
+* **0.4-pre** - Druckfeder hinzugefügt
