@@ -58,6 +58,8 @@ _Natur:_
 _Herstellung:_
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/spring.png)
 [Druckfeder](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Druckfeder) |
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/crushed_bauxite.png)
+[Gemahlenes Bauxit](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlenes-Bauxit) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/footer_gifs/crushed_ores.gif)
 [Gemahlene Erze](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/rubber.png)
