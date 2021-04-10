@@ -24,7 +24,7 @@ _Baumaterial:_
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/footer_gifs/metal_planks.gif)
 [Metallblechlatten](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechlatten)
 
-_Maschinen_:
+_Maschinen:_
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/electric_furnace_front.png)
 [Elektrischer Ofen](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Elektrischer-Ofen) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/itemblock/copper_cable.png)
