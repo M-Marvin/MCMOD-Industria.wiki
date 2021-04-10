@@ -46,4 +46,4 @@ Der mobile Generator verbrennt, wie auch ein Ofen, Brennstoff, um elektrische En
 Der mobile Generator ist für die Grundversorgung beim Beginn des Spiels gedacht oder als tragbare Energiequelle. Er sollte möglichst schnell durch andere Kraftwerke ersetzt werden, da mobile Generatoren nur sehr wenig Energie im Vergleich zu anderen Kraftwerken bereitstellen können.
 
 ### Geschichte
-* **0.1-pre** - Mobiler Generator hinzugefügt
+* **0.2-pre** - Mobiler Generator hinzugefügt
