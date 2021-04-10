@@ -1,4 +1,4 @@
-**Metalllösungen** _(Al₂(SO₄)₃(aq), (Fe₂(SO₄)₃(aq), CuSO₄(aq), SnSO₄(aq) und Na₂WO₄(aq))_ fallen als Produktionsschritt bei der industriellen Metallgewinnung bestimmter Metalle an und werden zur Herstellung verschiedener technischer Produkte benötigt.
+**Metalllösungen** _(Al₂(SO₄)₃(aq), CuSO₄(aq), Fe₂(SO₄)₃(aq), CuSO₄(aq), SnSO₄(aq) und Na₂WO₄(aq))_ fallen als Produktionsschritt bei der industriellen Metallgewinnung bestimmter Metalle an und werden zur Herstellung verschiedener technischer Produkte benötigt.
 
 > **INHALTSVERZEICHNIS**
 
@@ -66,4 +66,4 @@ Später werden Lösungen weitere Einsatzzwecke erhalten wie etwa die Leiterplatt
 
 ### Geschichte
 
-* **0.3-pre** - Aluminium-, Eisen-, Kupfer-, Zinn- und Wolframlösung hinzugefügt
+* **0.3-pre** - Aluminium-, Kupfer-, Eisen-, Zinn- und Wolframlösung hinzugefügt
