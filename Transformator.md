@@ -50,4 +50,4 @@ Werden mehrere Eingänge an den Transformator angebaut, Addiert sich deren einge
 * _Ein Eingang mit 500 W und ein Eingang mit 300 W -> Maximal 800 W sind am Ausgang übertragbar._<br>
 
 ### Geschichte
-* **0.1-pre** - Transformator hinzugefügt.
+* **0.2-pre** - Transformator und Spule hinzugefügt.
