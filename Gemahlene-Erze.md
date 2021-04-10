@@ -1,5 +1,13 @@
 **Gemahlene Erze** sind Zwischenprodukte, die bei der industriellen Metallgewinnung aus Erzen entstehen.
 
+![Gemahlenes Kupfererz](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/crushed_copper_ore.png)
+![Gemahlenes Golderz](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/crushed_gold_ore.png)
+![Gemahlenes Eisenerz](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/crushed_iron_ore.png)
+![Gemahlenes Nickelerz](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/crushed_nickel_ore.png)
+![Gemahlenes Palladiumerz](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/crushed_palladium_ore.png)
+![Gemahlenes Silbererz](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/crushed_silver_ore.png)
+![Gemahlenes Zinnerz](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/crushed_tin_ore.png)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze#eigenschaften)
