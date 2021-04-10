@@ -1,5 +1,7 @@
 **Kunststoffpellets** sind ein Material, das für zahlreiche Herstellungsprozesse verwendet wird.
 
+![Kunststoffpellet](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/plastic_pellet.png)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Kunststoffpellet#eigenschaften)
