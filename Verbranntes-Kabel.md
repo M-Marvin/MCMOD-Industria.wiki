@@ -1,4 +1,4 @@
-Das **Verbranntes Kabel** entsteht, wenn ein normales [Kabel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Elektrisches-Kabel) überlastet wird.
+Das **verbrannte Kabel** entsteht, wenn ein normales [Kabel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Elektrisches-Kabel) überlastet wird.
 
 > **INHALTSVERZEICHNIS**
 
