@@ -1,14 +1,14 @@
-**Metalllösungen** fallen als Produktionsschritt bei der industriellen Metallgewinnung bestimmter Metalle an und werden zur Herstellung verschiedener technischer Produkte benötigt.
+**Metalllösungen** _(Al₂(SO₄)₃(aq), (Fe₂(SO₄)₃(aq), CuSO₄(aq), SnSO₄(aq) und Na₂WO₄(aq))_ fallen als Produktionsschritt bei der industriellen Metallgewinnung bestimmter Metalle an und werden zur Herstellung verschiedener technischer Produkte benötigt.
 
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metalll%C3%B6sung#eigenschaften)
 
-> Herstellung
+> [Herstellung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metalll%C3%B6sung#herstellung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metalll%C3%B6sung#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metalll%C3%B6sung#geschichte)
 
 ### Eigenschaften
 
