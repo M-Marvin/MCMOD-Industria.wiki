@@ -1,4 +1,4 @@
-Das **Verbranntes Kabel** entsteht wenn ein normales Kabel überlastet wird.
+Das **Verbranntes Kabel** entsteht, wenn ein normales [https://github.com/M-Marvin/MCMOD-RedTec/wiki/Elektrisches-Kabel](Kabel) überlastet wird.
 
 > **INHALTSVERZEICHNIS**
 
@@ -42,16 +42,13 @@ Drops|sich selbst
 * `burned_cable`
 
 ### Gewinnung
-Das verbrannte Kabel kann nur durch das überlasten von normalen Kabeln verwendet werden.
+Das verbrannte Kabel kann nur durch das Überlasten von normalen Kabeln erhalten werden.
 
-Das verbrannte Kabel hat eine maximale Strombelastbarkeit von 10A.
-Wird diese überschritten soprüht es funken und setzt benachbarte Blöcke in brannt.
-Außerdem hat es eine gewisse Chance, bei Überlastung zerstört zu werden.
+Das verbrannte Kabel hat eine maximale Strombelastbarkeit von 10A. Wird diese überschritten, sprüht es Funken und setzt benachbarte Blöcke in Brand. Außerdem hat es eine gewisse Chance, bei Überlastung zerstört zu werden.
 
-Das Verbrannt Kabel speichert welches Kabel es vorher war, in einer TileEntity und wenn das
-Kabel gedroppt wird, in dem Item.
+Das verbrannte Kabel speichert, welches Kabel es vorher war, in einer TileEntity und, wenn es gedroppt wird, in dem Item.
 
-Zur Zeit hat das verbrannte Kabel noch keinen weiteren nutzen.
+Zurzeit hat das verbrannte Kabel noch keinen weiteren Nutzen.
 
 ### Geschichte
 * **0.5-pre** - Verbranntes Kabel hinzugefügt
