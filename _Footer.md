@@ -2,8 +2,7 @@
 
 > **Allgemeine Infos**
 
-[Tabellenvorlagen](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Tabellenvorlagen) |
-[Test-Seite](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Tabellentest)
+[Tabellenvorlagen](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Tabellenvorlagen)
 
 > **Blöcke**
 
@@ -26,6 +25,8 @@ _Baumaterial:_
 [Metallblechlatten](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metallblechlatten)
 
 _Maschinen_:
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/electric_furnace_front.png)
+[Elektrischer Ofen](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Elektrischer-Ofen) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/itemblock/copper_cable.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/itemblock/electrolyt_copper_cable.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/itemblock/aluminium_cable.png)
@@ -37,6 +38,8 @@ _Maschinen_:
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/itemblock/fluid_pipe.png)
 [Rohr](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Rohr) |
 [Spule](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Transformator) |
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/thermal_zentrifuge_front.png)
+[Thermalzentrifuge](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Thermalzentrifuge) |
 [Transformator](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Transformator) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/itemblock/burned_cable.png)
 [Verbranntes Kabel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Verbranntes-Kabel)
