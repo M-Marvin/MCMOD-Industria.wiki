@@ -30,12 +30,16 @@ _Maschinen_:
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/itemblock/electrolyt_copper_cable.png)
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/itemblock/aluminium_cable.png)
 [Elektrisches Kabel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Elektrisches-Kabel) |
-![G](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/generator_front.png)
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/alloy_furnace_front.png)
+[Legierungsofen](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Legierungsofen) |
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/block/generator_front.png)
 [Mobiler Generator](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Mobiler-Generator) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/itemblock/fluid_pipe.png)
 [Rohr](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Rohr) |
 [Spule](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Transformator) |
-[Transformator](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Transformator)
+[Transformator](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Transformator) |
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/itemblock/burned_cable.png)
+[Verbranntes Kabel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Verbranntes-Kabel)
 
 > **Items**
 
