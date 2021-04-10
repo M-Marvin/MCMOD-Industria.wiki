@@ -1,6 +1,8 @@
 Das Mineral **Salz** _(NaCl)_ wird dazu benötigt, Natrium zu gewinnen und kann aus Wasser gefiltert werden.
 
-> **INHALTSVERZECIHNIS**
+![Salz](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/nature/salt.png)
+
+> **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Salz#eigenschaften)
 
