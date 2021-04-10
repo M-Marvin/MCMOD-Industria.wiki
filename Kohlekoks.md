@@ -1,6 +1,6 @@
 **Kohlekoks** ist ein Rohstoff, der zur Herstellung von Stahl aus Eisen benötigt wird.
 
-![https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/coal_coke.png](Kohlekoks)
+![Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/coal_coke.png)
 
 > **INHALTSVERZEICHNIS**
 
