@@ -62,4 +62,4 @@ Zum Einen  ist sie notwendig, um aus [Wolframit](https://github.com/M-Marvin/MCM
 Zweitens wird die Lauge benötigt, um [Schwefelsäure](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefels%C3%A4ure) zu erzeugen. In der Mischanlage werden 1000mb Natronlauge und 2 Stück [Schwefel](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefel) zu 1000mb Schwefelsäure verarbeitet.
 
 ### Geschichte
-* **0.4-pre** _(unveröffentlicht)_ - Natronlauge hinzugefügt
+* **0.4-pre** - Natronlauge hinzugefügt
