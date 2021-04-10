@@ -34,4 +34,4 @@ Die ausgegebene Nachricht lautet:
 * "Energie an `Gerät`: `Spannung`V, `Stromstärke`A, `Leistung`W, Verfügbar: `Leistung`W (`Stromstärke`A)"
 
 ### Geschichte:
-* **0.x-pre** - Multimeter hinzugefügt
+* **0.3-pre** - Multimeter hinzugefügt
