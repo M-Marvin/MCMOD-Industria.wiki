@@ -1,4 +1,4 @@
-**Metalllösungen** _(Al₂(SO₄)₃(aq), CuSO₄(aq), Fe₂(SO₄)₃(aq), CuSO₄(aq), SnSO₄(aq) und Na₂WO₄(aq))_ fallen als Produktionsschritt bei der industriellen Metallgewinnung bestimmter Metalle an und werden zur Herstellung verschiedener technischer Produkte benötigt.
+**Metalllösungen** _(Al₂(SO₄)₃(aq), CuSO₄(aq), Fe₂(SO₄)₃(aq), SnSO₄(aq) und Na₂WO₄(aq))_ fallen als Produktionsschritt bei der industriellen Metallgewinnung bestimmter Metalle an und werden zur Herstellung verschiedener technischer Produkte benötigt.
 
 ![Eimer Aluminiumlösung](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/fluid_buckets/aluminium_solution_bucket.png)
 ![Eimer Kupferlösung](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/fluid_buckets/copper_solution_bucket.png)
