@@ -1,4 +1,4 @@
-Die **Thermalzentrifuge** kann Materialen z.B. Legierungen in ihre Ursprungs Materialien zerlegen.
+Die **Thermalzentrifuge** kann Materialen, etwa Legierungen, in ihre Bestandteile zerlegen.
 
 > **INHALTSVERZEICHNIS**
 
@@ -35,15 +35,15 @@ Drops|sich selbst
 
 **Datenwerte**
 
-* `thermal_zentrifuge`
+* `thermal_zentrifuge` [sic!]
 
 ### Herstellung
 [folgt]
 
 ### Verwendung
-Die Thermalzentrifuge schaltet sich ein wenn ein Item mit gültigem Rezept eingelegt wurde, und sie mit ausreichend Strom versorgt wird.
-Sobald sie sich einschaltet, läuft der Prozess-Balken im GUI ab, ist er bei 100% angekommen werden die Produkte ausgegeben und das Material verbraucht.
-Bevor aber der nächste durchlauf Startet, muss erst der Temperaturbalken abkühlen, weshalb die Thermalzentrifuge eine der langsameren Maschinen ist.
+Die Thermalzentrifuge schaltet sich ein, wenn ein Item mit gültigem Rezept eingelegt wurde, und sie mit ausreichend Strom versorgt wird.
+Sobald sie sich einschaltet, läuft der Prozess-Balken im GUI ab, ist er bei 100% angekommen, werden die Produkte ausgegeben und das Material verbraucht.
+Bevor aber der nächste Durchlauf startet, muss erst der Temperaturbalken abkühlen, weshalb die Thermalzentrifuge eine der langsameren Maschinen ist.
 
 ### Geschichte
 * **0.3-pre** - Thermalzentrifuge hinzugefügt, sie hat aber noch keine Vordertextur
