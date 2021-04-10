@@ -19,7 +19,7 @@ Schwerkraft|Nein
 Lichtlevel|0
 Entflammbar|Nein
 Verbrennt|Nein
-Verschiebbar|Nein
+Verschiebbar|Ja
 Explosionswiderstand|0,2
 Härte|0,2
 Stromverbrauch|0 W
