@@ -53,4 +53,4 @@ Man kann auch direkt zur Thermalzentrifuge übergehen, wo statt Steinstaub Schla
 Alternativ kann ein gemahlenes Erz in einem normalen Ofen zu einem Barren des jeweiligen Metalls geschmolzen werden.
 
 ### Geschichte
-* **0.4-pre** _(unveröffentlicht)_ - Gemahlenes Kupfer-, Gold-, Eisen-, Nickel-, Palladium-, Silber- und Zinnerz hinzugefügt.
+* **0.4-pre** - Gemahlenes Kupfer-, Gold-, Eisen-, Nickel-, Palladium-, Silber- und Zinnerz hinzugefügt.
