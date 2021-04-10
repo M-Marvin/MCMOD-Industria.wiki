@@ -29,7 +29,7 @@ Gemahlenes Bauxit wird erzeugt, indem [Bauxit](https://github.com/M-Marvin/MCMOD
 
 ### Verwendung
 
-Während bei normalen Metallen die [gemahlenen Erze](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze) nur zur Ausbeuteverbesserung dienen, ist bei der Aluminiumproduktion das Mahlen des Bauxits unerlässlich. Das gemahlene Bauxit wird mit [Schwefelsäure](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefels%C3%A4ure) in der Mischanlage zu [Aluminiumlösung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metalll%C3%B6sung) vermischt, aus der dann Aluminium gewonnen werden kann.
+Während bei normalen Metallen die [gemahlenen Erze](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze) nur zur Ausbeuteverbesserung dienen, ist bei der Aluminiumproduktion das Mahlen des Bauxits unerlässlich. Das gemahlene Bauxit wird mit [Schwefelsäure](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Schwefels%C3%A4ure) in der Mischanlage zu [Aluminiumlösung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Metalll%C3%B6sung) vermischt, aus der dann Aluminium gewonnen werden kann. Ähnlich verhält sich [gemahlenes Wolframit](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlenes-Wolframit).
 
 ### Geschichte
 
