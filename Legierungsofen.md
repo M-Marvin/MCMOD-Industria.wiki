@@ -1,4 +1,4 @@
-Der **Legierungsofen** ist ein elektrischer Ofen, der in der Lage ist, mehrere Metalle (oder andere Materialien) zu einem neuen Metall zu legieren.
+Der **Legierungsofen** ist ein elektrischer Ofen, der genutzt wird, um mehrere Metalle oder andere Materialien zu einem neuen Metall zu legieren.
 
 > **INHALTSVERZEICHNIS**
 
@@ -41,7 +41,7 @@ Drops|sich selbst
 ---
 
 ### Verwendung
-Ergeben die in den 3 Eingabeslots eingelegten Items ein gültiges Rezept, und ist der Legierungsofen mit ausreichend Strom versorgt, schaltet er sich ein und beginnt mit der Produktion.
+Ergeben die in den 3 Eingabeslots eingelegten Items ein gültiges Rezept und ist der Legierungsofen mit ausreichend Strom versorgt, schaltet er sich ein und beginnt mit der Produktion.
 
 ### Geschichte
 * **0.3-pre** - Legierungsofen hinzugefügt
