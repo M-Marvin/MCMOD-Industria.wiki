@@ -62,6 +62,8 @@ _Herstellung:_
 [Gemahlenes Bauxit](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlenes-Bauxit) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/footer_gifs/crushed_ores.gif)
 [Gemahlene Erze](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlene-Erze) |
+![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/crushed_wolframite.png)
+[Gemahlenes Wolframit](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlenes-Wolframit) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/rubber.png)
 [Gummi](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gummi) |
 ![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/Projekt/src/main/resources/assets/redtec/textures/item/coal_coke.png)
