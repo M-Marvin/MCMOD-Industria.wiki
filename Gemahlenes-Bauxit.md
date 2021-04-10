@@ -1,5 +1,7 @@
 **Gemahlenes Bauxit** ist ein Zwischenschritt bei der Produktion von Aluminium.
 
+![Gemahlenes Bauxit](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/crushed_bauxite.png)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlenes-Bauxit#eigenschaften)
