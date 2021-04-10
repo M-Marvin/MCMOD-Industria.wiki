@@ -1,5 +1,7 @@
 **Gummi** ist ein Rohstoff, der zur Herstellung vieler elektrischer Geräte und Kabel benötigt wird.
 
+![Gummi](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/rubber.png)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gummi#eigenschaften)
