@@ -40,4 +40,4 @@ Des Weiteren entstehen reine Metalle, wenn Metallprodukte zum Recycling in der S
 Reines Metall ist der letzte Zwischenschritt der industriellen Metallgewinnung der meisten Metalle. In verschiedenen Öfen kann es zu Barren geschmolzen werden. Pro reiner Metalleinheit werden zwei Barren des jeweiligen Metalls produziert, was ertragreicher ist als die Erze direkt einzuschmelzen.
 
 ### Geschichte
-* **0.4-pre** _(unveröffentlicht)_ - reines Gold, Nickel, Palladium und Silber hinzugefügt
+* **0.4-pre** - reines Gold, Nickel, Palladium und Silber hinzugefügt
