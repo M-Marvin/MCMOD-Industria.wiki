@@ -49,4 +49,4 @@ Daneben kann es auch als Baumaterial dienen.
 
 ### Geschichte
 
-* **0.4-pre** _(unveröffentlicht)_ - Wolframit hinzugefügt
+* **0.4-pre** - Wolframit hinzugefügt
