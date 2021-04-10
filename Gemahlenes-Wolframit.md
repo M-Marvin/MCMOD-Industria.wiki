@@ -1,5 +1,7 @@
 **Gemahlenes Wolframit** ist ein Item, das im Laufe der Produktion von Wolfram entsteht.
 
+![Gemahlenes Wolframit](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/crushed_wolframite.png)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Gemahlenes-Wolframit#eigenschaften)
