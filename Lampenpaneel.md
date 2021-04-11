@@ -31,7 +31,7 @@ Drops|sich selbst
 
 **Blockeigenschaften**
 * `lit` mit den Werten `true` oder `false` für den Aktivierungszustand der Lampe
-* `waterlogged` mit den Werten `true` oder `false` ob der Block mit Wasser gefüllt ist
+* `waterlogged` mit den Werten `true` oder `false` für eine mögliche Flutung mit Wasser
 
 **Datenwerte**
 * `panel_lamp`
