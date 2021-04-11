@@ -58,4 +58,4 @@ Metallblechlatten dienen ausschließlich als Baumaterial. Oxidierte Kupfer-, Eis
 
 ### Geschichte:
 * **0.3-pre** - Aluminium-, Elektrolytkupferlegierungs- und Stahlblechlatten hinzugefügt.
-* **0.4-pre** _(unveröffentlicht)_ - Texturen von Aluminium-, Elektrolytkupferlegierungs- und Stahlblechlatten verändert
+* **0.4-pre** - Texturen von Aluminium-, Elektrolytkupferlegierungs- und Stahlblechlatten verändert
