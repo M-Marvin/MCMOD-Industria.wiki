@@ -1,5 +1,8 @@
 **Wolframit** ist ein dunkles kristallines Gestein, aus dem in mehreren Schritten Wolfram erhalten werden kann. **Wolframithaltiger Stein** enthält weniger Wolfram.
 
+![Wolframit](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/block_renders/180x200_Wolframit.png)
+![Wolframithaltiger Stein](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/block_renders/180x200_Wolframithaltiger%20Stein.png)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Wolframit#eigenschaften)
