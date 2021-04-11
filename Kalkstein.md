@@ -4,15 +4,15 @@
 
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Kalkstein#eigenschaften)
 
-> Vorkommen
+> [Vorkommen](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Kalkstein#vorkommen)
 
-> Gewinnung
+> [Gewinnung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Kalkstein#gewinnung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Kalkstein#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Kalkstein#geschichte)
 
 ### Eigenschaften
 
