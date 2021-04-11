@@ -56,6 +56,8 @@ Metallblechlatten können aktuell nicht hergestellt werden.
 ### Verwendung
 Metallblechlatten dienen ausschließlich als Baumaterial. Oxidierte Kupfer-, Eisen. oder Zinnblechlatten können in der Schredder zu [Oxiden](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Oxide) zermahlen werden, wodurch sie recycelt werden können.
 
+Redstonelegierungsblechlatten geben ein Redstone-Signal der Stärke 8 ab.
+
 ### Geschichte:
 * **0.3-pre** - Aluminium-, Elektrolytkupferlegierungs- und Stahlblechlatten hinzugefügt.
 * **0.4-pre** - Texturen von Aluminium-, Elektrolytkupferlegierungs- und Stahlblechlatten verändert
