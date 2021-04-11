@@ -55,6 +55,8 @@ Metallblechblöcke können aktuell nicht hergestellt werden.
 ### Verwendung
 Metallblechblöcke dienen als Baumaterial. Oxidierte Eisen-, Kupfer- oder Zinnblechblöcke können zur Rückgewinnung der jeweiligen [Oxide](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Oxide) in der Schredder zerkleinert werden, um die Materialien zu recyclen.
 
+Redstonelegierungsblechblöcke geben ein Redstone-Signal der Stärke 8 ab.
+
 ### Geschichte
 * **0.1-pre** - Metallplattenblock hinzugefügt, ähnelt dem Leitstein
-* **0.4-pre** _(unveröffentlicht)_ - Aluminium-, Kupfer-, Elektrolytkupferlegierungs-, Gold-, Eisen-, Monel-, Netherit-, Nickel-, Palladium-, Silber-, Zinn- und Wolframblechblock hinzugefügt
+* **0.4-pre**  - Aluminium-, Kupfer-, Elektrolytkupferlegierungs-, Gold-, Eisen-, Monel-, Netherit-, Nickel-, Palladium-, Redstonelegierungs-, Silber-, Zinn- und Wolframblechblock hinzugefügt
