@@ -8,7 +8,7 @@
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gemahlener-Stein#eigenschaften)
 
-> [Gewinung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gemahlener-Stein#gewinnung)
+> [Gewinnung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gemahlener-Stein#gewinnung)
 
 > [Verwendung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gemahlener-Stein#verwendung)
 
