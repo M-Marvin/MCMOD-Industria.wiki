@@ -24,7 +24,10 @@ _Baumaterial:_
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/WikiResources/footer_gifs/metal_plates.gif)
 [Metallblechblöcke](https://github.com/M-Marvin/MCMOD-industria/wiki/Metallblechbl%C3%B6cke) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/WikiResources/footer_gifs/metal_planks.gif)
-[Metallblechlatten](https://github.com/M-Marvin/MCMOD-industria/wiki/Metallblechlatten)
+[Metallblechlatten](https://github.com/M-Marvin/MCMOD-industria/wiki/Metallblechlatten) |
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/polished_bricks.gif)
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/cracked_polished_bricks.gif)
+[Polierte Ziegel](https://github.com/M-Marvin/MCMOD-Industria/wiki/Polierte-Ziegel)
 
 _Maschinen:_
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/electric_furnace_front.png)
