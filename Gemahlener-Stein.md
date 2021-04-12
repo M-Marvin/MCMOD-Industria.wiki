@@ -6,13 +6,13 @@
 
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gemahlener-Stein#eigenschaften)
 
-> Gewinnung
+> [Gewinung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gemahlener-Stein#gewinnung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gemahlener-Stein#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gemahlener-Stein#geschichte)
 
 ### Eigenschaften
 
