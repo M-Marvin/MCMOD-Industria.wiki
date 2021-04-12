@@ -52,7 +52,7 @@ Stirbt der Spieler durch Kontakt mit Natronlauge, lauten die möglichen Todesmel
 * `natron_lye` für die ausgeschüttete Flüssigkeit
 
 ### Herstellung
-Aktuell kann Natronlauge nicht hergestellt werden.
+Natronlauge wird in der Mischanlage aus Wasser und [Natrium](https://github.com/M-Marvin/MCMOD-Industria/wiki/Natrium) gewonnen. 1000 mb Wasser und x Stück Natrium ergeben dabei 1000 mb Natronlauge.
 
 ### Verwendung
 Natronlauge wird für zwei Hauptzwecke verwendet:
