@@ -64,6 +64,8 @@ _Herstellung:_
 [Gemahlenes Bauxit](https://github.com/M-Marvin/MCMOD-industria/wiki/Gemahlenes-Bauxit) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/WikiResources/footer_gifs/crushed_ores.gif)
 [Gemahlene Erze](https://github.com/M-Marvin/MCMOD-industria/wiki/Gemahlene-Erze) |
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/crushed_stones.gif)
+[Gemahlener Stein](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gemahlener-Stein) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/crushed_wolframite.png)
 [Gemahlenes Wolframit](https://github.com/M-Marvin/MCMOD-industria/wiki/Gemahlenes-Wolframit) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/rubber.png)
@@ -72,6 +74,8 @@ _Herstellung:_
 [Kohlekoks](https://github.com/M-Marvin/MCMOD-industria/wiki/Kohlekoks) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/plastic_pellets.png)
 [Kunststoffpellet](https://github.com/M-Marvin/MCMOD-industria/wiki/Kunststoffpellet) |
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/natrium.png)
+[Natrium](https://github.com/M-Marvin/MCMOD-Industria/wiki/Natrium) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/copper_oxid.png)
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/iron_oxid.png)
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/tin_oxid.png)
