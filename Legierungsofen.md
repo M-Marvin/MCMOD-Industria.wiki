@@ -41,7 +41,16 @@ Drops|sich selbst
 ---
 
 ### Verwendung
-Ergeben die in den 3 Eingabeslots eingelegten Items ein gültiges Rezept und ist der Legierungsofen mit ausreichend Strom versorgt, schaltet er sich ein und beginnt mit der Produktion.
+
+Mit dem Legierungsofen können mehrere Metalle oder Materialien zu einem neuen Metall legiert werden. Folgende Legierungen sind verfügbar:
+
+* **Bronze** aus Kupfer und Zinn
+* **Elektrolytkupfer** aus Kupfer und Gold
+* **Monel** aus Kupfer und Nickel sowie
+* **Redstonelegierung** aus Gold und Redstone
+* **Rohstahl** aus Eisen, Kalk und Kohlekoks
+
+Ergeben die in den 3 Eingabeslots eingelegten Items ein gültiges Rezept und ist der Legierungsofen mit ausreichend Strom versorgt, schaltet er sich automatisch ein und beginnt mit der Produktion.
 
 ### Geschichte
 * **0.3-pre** - Legierungsofen hinzugefügt
