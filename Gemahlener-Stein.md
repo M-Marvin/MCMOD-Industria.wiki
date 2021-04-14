@@ -43,4 +43,4 @@ Gemahlener Stein kann entweder wieder zusammengesetzt werden, wobei wieder die A
 
 ### Geschichte
 
-* **0.x-pre** - gemahlener Schwarzstein, gemahlenes Netherrack und gemahlener Stein hinzugefügt
+* **0.3-pre** - gemahlener Schwarzstein, gemahlenes Netherrack und gemahlener Stein hinzugefügt
