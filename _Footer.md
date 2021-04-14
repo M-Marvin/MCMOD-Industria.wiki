@@ -19,6 +19,10 @@ _Natur:_
 [Wolframit](https://github.com/M-Marvin/MCMOD-industria/wiki/Wolframit)
 
 _Baumaterial:_
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/cardboard_block_side.png)
+[Gebundener Pappblock](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gebundener-Pappblock) |
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/painted_planks.gif)
+[Gefärbte Holzbretter](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gef%C3%A4rbte-Holzbretter) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/panel_lamp_on.png)
 [Lampenpaneel](https://github.com/M-Marvin/MCMOD-industria/wiki/Lampenpaneel) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/WikiResources/footer_gifs/metal_plates.gif)
@@ -83,6 +87,8 @@ _Herstellung:_
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/iron_oxid.png)
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/tin_oxid.png)
 [Oxide](https://github.com/M-Marvin/MCMOD-industria/wiki/Oxide) |
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/cardboard_sheet.png)
+[Pappe](https://github.com/M-Marvin/MCMOD-Industria/wiki/Pappe) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/pure_gold.png)
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/pure_nickel.png)
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/pure_palladium.png)
