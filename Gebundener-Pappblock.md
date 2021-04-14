@@ -1,5 +1,7 @@
 Der **gebundene Pappblock** ist eine effiziente Möglichkeit, [Pappe](https://github.com/M-Marvin/MCMOD-Industria/wiki/Pappe) zu lagern.
 
+![Gebundener Pappblock](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/block_renders/180x200_Gebundener%20Kartonblock.png)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gebundener-Pappblock#eigenschaften)
