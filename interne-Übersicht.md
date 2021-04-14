@@ -6,7 +6,7 @@ Eisenerz|64|0|alle|-
 Nickelerz|64|0|alle|-
 Kupfererz|48|0|alle|-
 Zinnerz|48|0|alle|Jungle und Varianten, <br>Savanne und Varianten
-Silbererz|40|0|alle|Jungle und Varianten, <br>Gebirge und Varianten
+Silbererz|40|0|alle|Jungle und Varianten, <br>Gebirge und Varianten, <br> Taiga und Varianten
 Bleierz|32|0|Wüste und Varianten, <br>Savanne und Varianten, <br>Wald und Varianten <br>(nicht Birkenwald und Varianten)
 Golderz|32|0|alle|Mesa und Varianten
 Smaragderz|32|4|Gebirge und Varianten|-
