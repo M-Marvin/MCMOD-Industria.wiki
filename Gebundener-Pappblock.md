@@ -2,13 +2,13 @@ Der **gebundene Pappblock** ist eine effiziente Möglichkeit, [Pappe](https://gi
 
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gebundener-Pappblock#eigenschaften)
 
-> Herstellung
+> [Herstellung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gebundener-Pappblock#herstellung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gebundener-Pappblock#Verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gebundener-Pappblock#geschichte)
 
 ### Eigenschaften
 
