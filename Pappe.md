@@ -31,7 +31,7 @@ WIP
 
 Pappe ist ein wichtiger Rohstoff für einige technische Geräte, da aus ihr die Elektrolytpappe hergestellt wird.
 
-Außerdem kann sie, um effizienter gelagert zu werden, zu Pappbundblöcken zusammengesetzt werden.
+Außerdem kann sie, um effizienter gelagert zu werden, zu [gebundenen Pappblöcken](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gebundener-Pappblock) zusammengesetzt werden.
 
 ### Geschichte
 
