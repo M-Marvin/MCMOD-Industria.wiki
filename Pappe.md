@@ -2,13 +2,13 @@
 
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-Industria/wiki/Pappe#eigenschaften)
 
-> Herstellung
+> [Herstellung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Pappe#herstellung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Pappe#eigenschaften)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-Industria/wiki/Pappe#geschichte)
 
 ### Eigenschaften
 
