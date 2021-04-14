@@ -1,14 +1,16 @@
 **Gefärbte Holzbretter** sind ein dekoratives Baumaterial, das in 16 Farben verfügbar ist.
 
+![Gefärbte Holzbretter](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/block_renders/180x200_Gef%C3%A4rbte%20Holzbretter.gif)
+
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gef%C3%A4rbte-Holzbretter#eigenschaften)
 
-> Herstellung
+> [Herstellung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gef%C3%A4rbte-Holzbretter#herstellung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gef%C3%A4rbte-Holzbretter#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gef%C3%A4rbte-Holzbretter#geschichte)
 
 ### Eigenschaften
 
