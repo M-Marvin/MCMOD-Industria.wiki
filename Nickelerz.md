@@ -4,15 +4,15 @@
 
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-Industria/wiki/Nickelerz#eigenschaften)
 
-> Vorkommen
+> [Vorkommen](https://github.com/M-Marvin/MCMOD-Industria/wiki/Nickelerz#vorkommen)
 
-> Gewinnung
+> [Gewinnung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Nickelerz#gewinnung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Nickelerz#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-Industria/wiki/Nickelerz#geschichte)
 
 ### Eigenschaften
 
@@ -38,7 +38,7 @@ Drops|sich selbst
 
 ### Vorkommen
 
-In der Oberwelt kann in allen Biomen unter der Höhe `y=64` im Gestein gefunden werden.
+In der Oberwelt kann Nickelerz in allen Biomen unter der Höhe `y=64` im Gestein gefunden werden.
 
 ### Gewinnung
 
@@ -46,8 +46,8 @@ Es wird zum Abbau mindestens eine Steinspitzhacke benötigt, der Block droppt si
 
 ### Verwendung
 
-Als Ausgangsstoff für die Produktion von Zinn kann das Erz entweder direkt im Ofen zu einem Zinnbarren geschmolzen werden oder als Vorbereitung für die industrielle Metallproduktion [gemahlen](https://github.com/M-Marvin/MCMOD-industria/wiki/Gemahlene-Erze) werden.
+Als Ausgangsstoff für die Produktion von Nickel kann das Erz entweder direkt im Ofen zu einem Zinnbarren geschmolzen werden oder als Vorbereitung für die industrielle Metallproduktion [gemahlen](https://github.com/M-Marvin/MCMOD-industria/wiki/Gemahlene-Erze) werden.
 
 ### Geschichte
 
-* **0.1-pre** - Zinnerz hinzugefügt
+* **0.1-pre** - Nickelerz hinzugefügt
