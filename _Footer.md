@@ -12,8 +12,14 @@ _Natur:_
 [Bauxit](https://github.com/M-Marvin/MCMOD-industria/wiki/Bauxit) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/limestone.png)
 [Kalkstein](https://github.com/M-Marvin/MCMOD-industria/wiki/Kalkstein) |
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/copper_ore.png)
+[Kupfererz](https://github.com/M-Marvin/MCMOD-Industria/wiki/Kupfererz) * |
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/nickel_ore.png)
+[Nickelerz](https://github.com/M-Marvin/MCMOD-Industria/wiki/Nickelerz) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/salsola_stage3.png)
 [Salzkraut](https://github.com/M-Marvin/MCMOD-industria/wiki/Salzkraut) |
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/silver_ore.png)
+[Silbererz](https://github.com/M-Marvin/MCMOD-Industria/wiki/Silbererz) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/wolframit.png)
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/wolframit_ore.png)
 [Wolframit](https://github.com/M-Marvin/MCMOD-industria/wiki/Wolframit)
@@ -127,3 +133,5 @@ _Beta:_
 _Vollversion:_
 
 >[zur Hauptseite](https://github.com/M-Marvin/MCMOD-industria/wiki/Home)
+
+* Wird in 1.17 entfernt
