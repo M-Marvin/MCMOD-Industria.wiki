@@ -1,5 +1,7 @@
 **Pappe** ist ein aus Papier gefertigter Rohstoff, der zu verschiedenen Dingen weiter verarbeitet werden kann.
 
+![Pappe](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/item_views/crafting/cardboard_sheet.png)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-Industria/wiki/Pappe#eigenschaften)
