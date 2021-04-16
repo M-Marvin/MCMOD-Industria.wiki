@@ -4,15 +4,15 @@
 
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-Industria/wiki/Palladiumerz#eigenschaften)
 
-> Vorkommen
+> [Vorkommen](https://github.com/M-Marvin/MCMOD-Industria/wiki/Palladiumerz#vorkommen)
 
-> Gewinnung
+> [Gewinnung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Palladiumerz#gewinnung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Palladiumerz#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-Industria/wiki/Palladiumerz#geschichte)
 
 ### Eigenschaften
 
