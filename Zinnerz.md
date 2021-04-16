@@ -4,17 +4,16 @@
 
 > **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-Industria/wiki/Zinnerz#eigenschaften)
 
-> Vorkommen
+> [Vorkommen](https://github.com/M-Marvin/MCMOD-Industria/wiki/Zinnerz#vorkommen)
 
-> Gewinnung
+> [Gewinnung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Zinnerz#gewinnung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Zinnerz#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-Industria/wiki/Zinnerz#geschichte)
 
-### Eigenschaften
 
 ### Eigenschaften
 
