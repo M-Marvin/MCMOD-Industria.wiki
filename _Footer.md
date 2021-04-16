@@ -136,6 +136,6 @@ _Beta:_
 
 _Vollversion:_
 
->[zur Hauptseite](https://github.com/M-Marvin/MCMOD-industria/wiki/Home)
+>**[zur Hauptseite](https://github.com/M-Marvin/MCMOD-industria/wiki/Home)**
 
 `* Wird in 1.17 entfernt`
