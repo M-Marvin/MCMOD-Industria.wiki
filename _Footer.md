@@ -58,11 +58,11 @@ _Maschinen:_
 [Mobiler Generator](https://github.com/M-Marvin/MCMOD-industria/wiki/Mobiler-Generator) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/itemblock/fluid_pipe.png)
 [Rohr](https://github.com/M-Marvin/MCMOD-industria/wiki/Rohr) |
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/transformator_coil.png)
 [Spule](https://github.com/M-Marvin/MCMOD-industria/wiki/Transformator) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/thermal_zentrifuge_front.png)
 [Thermalzentrifuge](https://github.com/M-Marvin/MCMOD-industria/wiki/Thermalzentrifuge) |
 ![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/transformator.png)
-![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/transformator_coil.png)
 [Transformator](https://github.com/M-Marvin/MCMOD-industria/wiki/Transformator) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/itemblock/burned_cable.png)
 [Verbranntes Kabel](https://github.com/M-Marvin/MCMOD-industria/wiki/Verbranntes-Kabel)
