@@ -139,6 +139,7 @@ _Beta:_
 [0.5-pre](https://github.com/M-Marvin/MCMOD-industria/wiki/0.5-pre)
 
 _Vollversion:_
+[1.0](https://github.com/M-Marvin/MCMOD-Industria/wiki/1.0)
 
 >**[zur Hauptseite](https://github.com/M-Marvin/MCMOD-industria/wiki/Home)**
 
