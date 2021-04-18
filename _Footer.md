@@ -35,8 +35,8 @@ _Baumaterial:_
 [Gefärbte Holzbretter](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gef%C3%A4rbte-Holzbretter) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/panel_lamp_on.png)
 [Lampenpaneel](https://github.com/M-Marvin/MCMOD-industria/wiki/Lampenpaneel) |
-![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/oxidized_metal_plates.gif)
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/WikiResources/footer_gifs/metal_plates.gif)
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/oxidized_metal_plates.gif)
 [Metallblechblöcke](https://github.com/M-Marvin/MCMOD-industria/wiki/Metallblechbl%C3%B6cke) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/WikiResources/footer_gifs/metal_planks.gif)
 ![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/oxidized_metal_planks.gif)
