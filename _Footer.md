@@ -35,9 +35,11 @@ _Baumaterial:_
 [Gefärbte Holzbretter](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gef%C3%A4rbte-Holzbretter) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/panel_lamp_on.png)
 [Lampenpaneel](https://github.com/M-Marvin/MCMOD-industria/wiki/Lampenpaneel) |
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/oxidized_metal_plates.gif)
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/WikiResources/footer_gifs/metal_plates.gif)
 [Metallblechblöcke](https://github.com/M-Marvin/MCMOD-industria/wiki/Metallblechbl%C3%B6cke) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/WikiResources/footer_gifs/metal_planks.gif)
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/oxidized_metal_planks.gif)
 [Metallblechlatten](https://github.com/M-Marvin/MCMOD-industria/wiki/Metallblechlatten) |
 ![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/polished_bricks.gif)
 ![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/cracked_polished_bricks.gif)
@@ -59,6 +61,8 @@ _Maschinen:_
 [Spule](https://github.com/M-Marvin/MCMOD-industria/wiki/Transformator) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/thermal_zentrifuge_front.png)
 [Thermalzentrifuge](https://github.com/M-Marvin/MCMOD-industria/wiki/Thermalzentrifuge) |
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/transformator.png)
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/transformator_coil.png)
 [Transformator](https://github.com/M-Marvin/MCMOD-industria/wiki/Transformator) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/itemblock/burned_cable.png)
 [Verbranntes Kabel](https://github.com/M-Marvin/MCMOD-industria/wiki/Verbranntes-Kabel)
