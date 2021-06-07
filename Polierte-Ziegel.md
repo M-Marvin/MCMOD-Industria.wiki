@@ -3,15 +3,15 @@
 ![Polierte Ziegel](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/block_renders/180x200_Polierte%20Ziegel.gif)
 ![Rissige polierte Ziegel](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/block_renders/180x200_Rissige%20Polierte%20Ziegel.gif)
 
-> **INHALTSVERZECIHNIS**
+> **INHALTSVERZEICHNIS**
 
-> Eigenschaften
+> [Eigenschaften](https://github.com/M-Marvin/MCMOD-Industria/wiki/Polierte-Ziegel#eigenschaften)
 
-> Herstellung
+> [Herstellung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Polierte-Ziegel#herstellung)
 
-> Verwendung
+> [Verwendung](https://github.com/M-Marvin/MCMOD-Industria/wiki/Polierte-Ziegel#verwendung)
 
-> Geschichte
+> [Geschichte](https://github.com/M-Marvin/MCMOD-Industria/wiki/Polierte-Ziegel#geschichte)
 
 ### Eigenschaften
 
