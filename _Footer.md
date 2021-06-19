@@ -7,8 +7,8 @@
 > **Blöcke**
 
 _Natur:_
-![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/bauxit.png)
-![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/bauxit_ore.png)
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/bauxite.png)
+![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/bauxite_ore.png)
 [Bauxit](https://github.com/M-Marvin/MCMOD-industria/wiki/Bauxit) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/limestone.png)
 [Kalkstein](https://github.com/M-Marvin/MCMOD-industria/wiki/Kalkstein) |
@@ -22,8 +22,8 @@ _Natur:_
 [Salzkraut](https://github.com/M-Marvin/MCMOD-industria/wiki/Salzkraut) |
 ![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/silver_ore.png)
 [Silbererz](https://github.com/M-Marvin/MCMOD-Industria/wiki/Silbererz) |
-![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/wolframit.png)
-![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/wolframit_ore.png)
+![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/wolframite.png)
+![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/wolframite_ore.png)
 [Wolframit](https://github.com/M-Marvin/MCMOD-industria/wiki/Wolframit) |
 ![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/tin_ore.png)
 [Zinnerz](https://github.com/M-Marvin/MCMOD-Industria/wiki/Zinnerz)
