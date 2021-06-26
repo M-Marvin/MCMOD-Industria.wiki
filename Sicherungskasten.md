@@ -30,9 +30,8 @@ Drops|sich selbst
 
 **Blockeigenschaften**
 
-* `closed` mit den Werten `true` oder `false` gibt an der Schalter gescholsen ("an") oder geöffnet ("aus") ist
+* `on` mit den Werten `true` oder `false` gibt an der Schalter gescholssen ("an") oder geöffnet ("aus") ist
 * `facing` mit den Werten `north`, `south`, `east` oder `west` für die Richtung des Sicherungskastens
-* `powered` mit den Werten `true` oder `false` gibt an ob der Sicherungskasten mit Redstone aktiviert wurde
 
 **Datenwerte**
 
