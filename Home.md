@@ -14,6 +14,6 @@ _(C’est la même chose pour le français, **peut-être**, il y aura aussi une 
 Willkommen im **Industria**-Wiki!
 Hier sind alle Infos über die Inhalte von "Industria" zusammengefasst. In der Übersicht am Ende der Seite finden sich Links zu allen Blöcken, Items, Kreaturen und übrigen Inhalten.
 
-Aktuell neueste Version: [0.5-pre](https://github.com/M-Marvin/MCMOD-Industria/wiki/0.5-pre) ([Download](https://github.com/M-Marvin/MCMOD-Industria/releases/tag/0.5-1.16.5))
+Aktuell neueste Version: 1.0 ([Download](https://github.com/M-Marvin/MCMOD-Industria/releases/tag/1.0-1.16.5))
 
 _Viel Spaß beim Lesen_
