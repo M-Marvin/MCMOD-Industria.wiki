@@ -4,6 +4,8 @@
 ![Kupferoxid](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/copper_oxide.png)
 ![Zinnoxid](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/tin_oxide.png)
 
+_(Kupfer- und Eisenoxid nutzen das Aussehen der Vanilla-Items Rohkupfer und -eisen, da diese von Industria deaktiviert werden.)_
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Oxide#eigenschaften)
