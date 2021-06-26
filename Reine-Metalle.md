@@ -5,6 +5,8 @@
 ![Palladium](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/palladium.png)
 ![Silber](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/silver.png)
 
+_(Reines Gold nutzt das Aussehen des Vanilla-Items Rohgold, da dieses von Industria deaktiviert  wird.)_
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Reine-Metalle#eigenschaften)
