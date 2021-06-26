@@ -1,4 +1,4 @@
-Der **Sicherungskasteb** ist eine Vorrichtung die Leitungen vor Überlastung Schützt.
+Der **Sicherungskasten** ist eine Vorrichtung die Leitungen vor Überlastung Schützt.
 
 > **INHALTSVERZEICHNIS**
 
