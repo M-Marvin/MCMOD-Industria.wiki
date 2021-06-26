@@ -129,18 +129,6 @@ _Werkzeuge & Waffen:_
 
 > **Gameplay**
 
-> **Versionen**
-
-_Beta:_
-[0.1-pre](https://github.com/M-Marvin/MCMOD-industria/wiki/0.1-pre) |
-[0.2-pre](https://github.com/M-Marvin/MCMOD-industria/wiki/0.2-pre) |
-[0.3-pre](https://github.com/M-Marvin/MCMOD-industria/wiki/0.3-pre) |
-[0.4-pre](https://github.com/M-Marvin/MCMOD-industria/wiki/0.4-pre) |
-[0.5-pre](https://github.com/M-Marvin/MCMOD-industria/wiki/0.5-pre)
-
-_Vollversion:_
-[1.0](https://github.com/M-Marvin/MCMOD-Industria/wiki/1.0)
-
 >**[zur Hauptseite](https://github.com/M-Marvin/MCMOD-industria/wiki/Home)**
 
 `* Wird in 1.17 entfernt`
