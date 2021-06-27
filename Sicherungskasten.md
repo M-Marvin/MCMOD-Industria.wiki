@@ -1,4 +1,4 @@
-Der **Sicherungskasten** ist eine Vorrichtung die Leitungen vor Überlastung Schützt.
+Der **Sicherungskasten** ist eine Vorrichtung, die Leitungen vor Überlastung schützt.
 
 > **INHALTSVERZEICHNIS**
 
@@ -30,7 +30,7 @@ Drops|sich selbst
 
 **Blockeigenschaften**
 
-* `on` mit den Werten `true` oder `false` gibt an der Schalter gescholssen ("an") oder geöffnet ("aus") ist
+* `on` mit den Werten `true` oder `false`, gibt an der Schalter geschlosssen ("an") oder geöffnet ("aus") ist
 * `facing` mit den Werten `north`, `south`, `east` oder `west` für die Richtung des Sicherungskastens
 
 **Datenwerte**
@@ -42,11 +42,9 @@ Drops|sich selbst
 
 ### Verwendung
 
-Der Sicherungkasten kann dazu genutzt werden, zu verhindern das Leitungen bei Überlastung zerstört werden.
-Er Unterbricht die Verbindung, wenn der Strom in der Leitung den der eingesetzten Sicherung übersteigt.
+Der Sicherungskasten kann dazu genutzt werden, zu verhindern, dass Leitungen bei Überlastung zerstört werden. Er Unterbricht die Verbindung, wenn der Strom in der Leitung den der eingesetzten Sicherung übersteigt.
 
-Ist die Sicherung eingesetzt, kann man die Verbindung Manuell über den Schalter ein und aus schalten.
-Der Sicherungskasten dient damit auch als ein Schalter.
+Ist die Sicherung eingesetzt, kann man die Verbindung manuell über den Schalter ein- und ausschalten. Der Sicherungskasten dient damit auch als ein Schalter.
 
 ### Geschichte
-* **0.1-pre** - Legierungsofen hinzugefügt
+* **0.x-pre** - Sicherungskasten hinzugefügt
