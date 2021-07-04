@@ -37,7 +37,7 @@ _Baumaterial:_
 [Lampenpaneel](https://github.com/M-Marvin/MCMOD-industria/wiki/Lampenpaneel) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/WikiResources/footer_gifs/metal_plates.gif)
 ![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/oxidized_metal_plates.gif)
-[Metallblechblöcke](https://github.com/M-Marvin/MCMOD-industria/wiki/Metallblechbl%C3%B6cke) |
+[Metallblechblock](https://github.com/M-Marvin/MCMOD-industria/wiki/Metallblechbl%C3%B6cke) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/WikiResources/footer_gifs/metal_planks.gif)
 ![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/oxidized_metal_planks.gif)
 [Metallblechlatten](https://github.com/M-Marvin/MCMOD-industria/wiki/Metallblechlatten) |
@@ -85,7 +85,7 @@ _Herstellung:_
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/crushed_bauxite.png)
 [Gemahlenes Bauxit](https://github.com/M-Marvin/MCMOD-industria/wiki/Gemahlenes-Bauxit) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/WikiResources/footer_gifs/crushed_ores.gif)
-[Gemahlene Erze](https://github.com/M-Marvin/MCMOD-industria/wiki/Gemahlene-Erze) |
+[Gemahlenes Erz](https://github.com/M-Marvin/MCMOD-industria/wiki/Gemahlene-Erze) |
 ![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/crushed_stones.gif)
 [Gemahlener Stein](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gemahlener-Stein) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/crushed_wolframite.png)
@@ -101,14 +101,14 @@ _Herstellung:_
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/copper_oxid.png)
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/iron_oxid.png)
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/tin_oxid.png)
-[Oxide](https://github.com/M-Marvin/MCMOD-industria/wiki/Oxide) |
+[Oxid](https://github.com/M-Marvin/MCMOD-industria/wiki/Oxide) |
 ![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/cardboard_sheet.png)
 [Pappe](https://github.com/M-Marvin/MCMOD-Industria/wiki/Pappe) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/pure_gold.png)
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/pure_nickel.png)
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/pure_palladium.png)
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/pure_silver.png)
-[Reine Metalle](https://github.com/M-Marvin/MCMOD-industria/wiki/Reine-Metalle)
+[Reines Metall](https://github.com/M-Marvin/MCMOD-industria/wiki/Reine-Metalle)
 
 
 _Werkzeuge & Waffen:_
