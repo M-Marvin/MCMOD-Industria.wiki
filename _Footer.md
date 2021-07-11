@@ -29,7 +29,7 @@ _Natur:_
 [Zinnerz](https://github.com/M-Marvin/MCMOD-Industria/wiki/Zinnerz)
 
 _Baumaterial:_
-![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/cardboard_block_side.png)
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/Projekt/src/main/resources/assets/industria/textures/block/cardbord_block_side.png)
 [Gebundener Pappblock](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gebundener-Pappblock) |
 ![](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/footer_gifs/painted_planks.gif)
 [Gefärbte Holzbretter](https://github.com/M-Marvin/MCMOD-Industria/wiki/Gef%C3%A4rbte-Holzbretter) |
