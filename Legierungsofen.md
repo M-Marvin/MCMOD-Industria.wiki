@@ -1,5 +1,7 @@
 Der **Legierungsofen** ist ein elektrischer Ofen, der genutzt wird, um mehrere Metalle oder andere Materialien zu einem neuen Metall zu legieren.
 
+![Legierungsofen](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/block_renders/180x200_Legierungsofen.gif)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Legierungsofen#eigenschaften)
