@@ -1,5 +1,7 @@
 Der **mobile Generator** ist der einfachste, aber auch ineffizienteste, Weg, elektrische Energie zu gewinnen.
 
+![Mobiler Generator](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/block_renders/180x200_Mobiler%20Generator.gif)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Mobiler-Generator#eigenschaften)
