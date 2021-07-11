@@ -1,5 +1,7 @@
 Der **elektrische Ofen** ist ein normaler Ofen, der jedoch mit elektrischer Energie beheizt wird.
 
+![Elektrischer Ofen](https://github.com/M-Marvin/MCMOD-Industria/blob/main/WikiResources/block_renders/180x200_Elektrischer%20Ofen.gif)
+
 > **INHALTSVERZEICHNIS**
 
 > [Eigenschaften](https://github.com/M-Marvin/MCMOD-RedTec/wiki/Elektrischer-Ofen#eigenschaften)
