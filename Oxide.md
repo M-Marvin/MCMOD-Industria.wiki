@@ -1,4 +1,4 @@
-**Oxide** sind ein Zwischenprodukt bei der industriellen Gewinnung von Eisen, Kupfer und Zinn aus Erzen, die auch beim Schreddern verwitterter Metallteile entstehen.
+**Oxide** _(Fe₂O₃, CuO und SnO₂)_ sind ein Zwischenprodukt bei der industriellen Gewinnung von Eisen, Kupfer und Zinn aus Erzen, die auch beim Schreddern verwitterter Metallteile entstehen.
 
 ![Eisenoxid](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/iron_oxide.png)
 ![Kupferoxid](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/item_views/crafting/copper_oxide.png)
