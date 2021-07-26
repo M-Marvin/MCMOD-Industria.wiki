@@ -118,7 +118,7 @@ _Werkzeuge & Waffen:_
 > **Flüssigkeiten**
 
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/WikiResources/footer_gifs/metal_solutions.gif)
-[Metallösung](https://github.com/M-Marvin/MCMOD-industria/wiki/Metalll%C3%B6sung) |
+[Metalllösung](https://github.com/M-Marvin/MCMOD-industria/wiki/Metalll%C3%B6sung) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/natron_lye_bucket.png)
 [Natronlauge](https://github.com/M-Marvin/MCMOD-industria/wiki/Natronlauge) |
 ![](https://github.com/M-Marvin/MCMOD-industria/blob/main/Projekt/src/main/resources/assets/industria/textures/item/raw_oil_bucket.png)
