@@ -16,6 +16,6 @@ Hier sind alle Infos über die Inhalte von "Industria" zusammengefasst. In der �
 
 ### Mod-Download
 
-Aktuell neueste Version: 1.0 ([Download](https://github.com/M-Marvin/MCMOD-Industria/releases/tag/1.0-1.16.5))
+Aktuell neueste Version: 0.6 ([Download](https://github.com/M-Marvin/MCMOD-Industria/releases/tag/0.6-1.16.5))
 
 _Viel Spaß beim Lesen_
