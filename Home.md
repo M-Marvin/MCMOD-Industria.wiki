@@ -1,16 +1,16 @@
 # Mod-Wiki
 
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/Symbols/us.png)
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/Symbols/gb.png)
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/Symbols/ca.png)
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main-1.20/WikiResources/Symbols/us.png)
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main-1.20/WikiResources/Symbols/gb.png)
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main-1.20/WikiResources/Symbols/ca.png)
 _Currently, there is no english version of this Wiki. While this Wiki is currently outdated as Industria is being largely re-written, it is planned to create a new Wiki in english language after Industria will have entered a status of being actually usable. The mod will be available in several languages, including english (US)._
 
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/Symbols/fr.png)
-![](https://github.com/M-Marvin/MCMOD-RedTec/blob/main/WikiResources/Symbols/ca.png)
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main-1.20/WikiResources/Symbols/fr.png)
+![](https://github.com/M-Marvin/MCMOD-Industria/blob/main-1.20/WikiResources/Symbols/ca.png)
 _Actuellement, il n'y a aucune version française de ce wiki-là. Ce wiki serai re-créé quand Industria sera utilisable. Une version française n'est pas prévue. Néanmois, le mod sera disponible en langue française en-jeu._
 
 OTHER LANGUAGES:
-Industria will, according to current planning, be available in the following languages: Deutsch, English (US), Français, Espan'ol, Nederlands, Slovenc'ina.
+Industria will, according to current planning, be available in the following languages: Deutsch (de_de) 🇩🇪, English (en_us) 🇺🇸, Français (fr_fr) 🇫🇷, Español (es_es) 🇪🇸, Nederlands (nl_nl) 🇳🇱, Slovenčina (sk_sk) 🇸🇰.
 
 ### VERALTET / UNVOLLSTÄNDIG / WIKI IM AUFBAU!
 
