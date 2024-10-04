@@ -10,7 +10,7 @@ _Currently, there is no english version of this Wiki. While this Wiki is current
 _Actuellement, il n'y a aucune version française de ce wiki-là. Ce wiki serai re-créé quand Industria sera utilisable. Une version française n'est pas prévue. Néanmois, le mod sera disponible en langue française en-jeu._
 
 OTHER LANGUAGES:
-Industria will, according to current planning, be available in the following languages: Deutsch (de_de) 🇩🇪, English (en_us) 🇺🇸, Français (fr_fr) 🇫🇷, Español (es_es) 🇪🇸, Nederlands (nl_nl) 🇳🇱, Slovenčina (sk_sk) 🇸🇰.
+Industria will, according to current planning, be available in the following languages: Deutsch (de_de) 🇩🇪, English (en_us) 🇺🇸, Français (fr_fr) 🇫🇷, Español (es_es) 🇪🇸, Nederlands (nl_nl) 🇳🇱, Slovenčina (sk_sk) 🇸🇰, Limba română (ro_ro) 🇷🇴.
 
 ### VERALTET / UNVOLLSTÄNDIG / WIKI IM AUFBAU!
 
